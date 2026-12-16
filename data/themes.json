@@ -1,0 +1,44 @@
+[
+    {
+        "key": "sacre",
+        "label": {
+            "fr": "Sacré & Rituel",
+            "en": "Sacred & Ritual"
+        }
+    },
+    {
+        "key": "cartographie",
+        "label": {
+            "fr": "Cartographie",
+            "en": "Cartography"
+        }
+    },
+    {
+        "key": "pouvoir",
+        "label": {
+            "fr": "Pouvoir & Guerre",
+            "en": "Power & Warfare"
+        }
+    },
+    {
+        "key": "globalisation",
+        "label": {
+            "fr": "Globalisation & Flux",
+            "en": "Globalization & Flows"
+        }
+    },
+    {
+        "key": "sublime",
+        "label": {
+            "fr": "Sublime & Contemplation",
+            "en": "Sublime & Contemplation"
+        }
+    },
+    {
+        "key": "ecocritique",
+        "label": {
+            "fr": "Climat & Écocritique",
+            "en": "Climate & Ecocriticism"
+        }
+    }
+]

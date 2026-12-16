@@ -1,0 +1,164 @@
+[
+    {
+        "key": "paleolithic",
+        "num": "I",
+        "dates": "27 000 ans avant J.C.",
+        "datesLocalized": {
+            "fr": "27 000 ans avant J.C.",
+            "en": "27,000 years BCE"
+        },
+        "seaLevelMeters": -120,
+        "texture": "../assets/textures/earth_paleo_120m.webp",
+        "label": {
+            "fr": "Paléolithique",
+            "en": "Paleolithic"
+        },
+        "title": {
+            "fr": "I. Paléolithique",
+            "en": "I. Paleolithic"
+        },
+        "seaLevelLabel": {
+            "fr": "Niveau marin : ~ -120 m (Glaciation)",
+            "en": "Sea level: ~ -120 m (Ice Age)"
+        },
+        "desc": {
+            "fr": "La mer glaciaire, nourricière, magique et liminale. Des littoraux aujourd'hui engloutis façonnent un bestiaire marin sacré au cœur des sanctuaires pariétaux.",
+            "en": "The glacial sea as a nourishing, magical, and liminal threshold where now-submerged coastlines shaped a sacred marine bestiary inside Paleolithic caves."
+        }
+    },
+    {
+        "key": "neolithic",
+        "num": "II",
+        "dates": "6000 à 500 ans avant J.C.",
+        "datesLocalized": {
+            "fr": "6000 à 500 ans avant J.C.",
+            "en": "6000 to 500 BCE"
+        },
+        "seaLevelMeters": -10,
+        "texture": "../assets/textures/earth_holocene.webp",
+        "label": {
+            "fr": "Néolithique",
+            "en": "Neolithic"
+        },
+        "title": {
+            "fr": "II. Néolithique & Protohistoire",
+            "en": "II. Neolithic & Protohistory"
+        },
+        "seaLevelLabel": {
+            "fr": "Niveau marin : transgression holocène (~ -10 m)",
+            "en": "Sea level: Holocene transgression (~ -10 m)"
+        },
+        "desc": {
+            "fr": "L'essor de la chasse maritime organisée, des cosmologies animistes et des paysages culturels maritimes inscrits durablement dans la pierre.",
+            "en": "The rise of organized marine hunting, animist cosmologies, and maritime cultural landscapes permanently inscribed in coastal stone."
+        }
+    },
+    {
+        "key": "antiquity",
+        "num": "III",
+        "dates": "3400 ans avant J.C. – 475 après J.C.",
+        "datesLocalized": {
+            "fr": "3400 ans avant J.C. – 475 après J.C.",
+            "en": "3400 BCE – 475 CE"
+        },
+        "seaLevelMeters": 0,
+        "texture": "../assets/textures/earth_present.webp",
+        "label": {
+            "fr": "Antiquité",
+            "en": "Antiquity"
+        },
+        "title": {
+            "fr": "III. Antiquité",
+            "en": "III. Antiquity"
+        },
+        "seaLevelLabel": {
+            "fr": "Niveau marin : proche de l'actuel (0 m)",
+            "en": "Sea level: near present (0 m)"
+        },
+        "desc": {
+            "fr": "La mer devient espace de commerce et de thalassocratie, tout en demeurant un chaos primordial affronté par la ruse rationnelle (mètis), la réciprocité rituelle ou la géométrie cosmologique.",
+            "en": "The sea becomes an arena of trade and thalassocracy while remaining a primordial chaos confronted through cunning reason (metis), ritual reciprocity, or cosmological geometry."
+        }
+    },
+    {
+        "key": "middleages",
+        "num": "IV",
+        "dates": "475 – 1492 après J.C.",
+        "datesLocalized": {
+            "fr": "475 – 1492 après J.C.",
+            "en": "475 – 1492 CE"
+        },
+        "seaLevelMeters": 0,
+        "texture": "../assets/textures/earth_present.webp",
+        "label": {
+            "fr": "Moyen Âge",
+            "en": "Middle Ages"
+        },
+        "title": {
+            "fr": "IV. Moyen Âge",
+            "en": "IV. Middle Ages"
+        },
+        "seaLevelLabel": {
+            "fr": "Niveau marin : actuel (0 m)",
+            "en": "Sea level: present (0 m)"
+        },
+        "desc": {
+            "fr": "Cartographier et connecter l'Oekoumène afro-eurasien, projeter une puissance logistique amphibie ou méditer sur l'eau comme flux autonome du Dao.",
+            "en": "Mapping and connecting the Afro-Eurasian Oikoumene, projecting amphibious naval logistics, or meditating on water as the autonomous flux of the Dao."
+        }
+    },
+    {
+        "key": "renaissance",
+        "num": "V",
+        "dates": "1492 – 1792 après J.C.",
+        "datesLocalized": {
+            "fr": "1492 – 1792 après J.C.",
+            "en": "1492 – 1792 CE"
+        },
+        "seaLevelMeters": 0,
+        "texture": "../assets/textures/earth_present.webp",
+        "label": {
+            "fr": "Renaissance & Moderne",
+            "en": "Early Modern"
+        },
+        "title": {
+            "fr": "V. Renaissance & Époque Moderne",
+            "en": "V. Renaissance & Early Modern"
+        },
+        "seaLevelLabel": {
+            "fr": "Niveau marin : actuel (0 m)",
+            "en": "Sea level: present (0 m)"
+        },
+        "desc": {
+            "fr": "L'horizon devient planétaire : mesuré par le renseignement cartographique, désacralisé par le commerce marchand ou domestiqué en décor du pouvoir politique.",
+            "en": "The horizon becomes planetary: measured by cartographic intelligence, desacralized by maritime commerce, or domesticated as courtly ornament of political power."
+        }
+    },
+    {
+        "key": "contemporary",
+        "num": "VI",
+        "dates": "1792 – Présent",
+        "datesLocalized": {
+            "fr": "1792 – Présent",
+            "en": "1792 – Present"
+        },
+        "seaLevelMeters": 0,
+        "texture": "../assets/textures/earth_present.webp",
+        "label": {
+            "fr": "Contemporain",
+            "en": "Contemporary"
+        },
+        "title": {
+            "fr": "VI. Époque Contemporaine",
+            "en": "VI. Contemporary Era"
+        },
+        "seaLevelLabel": {
+            "fr": "Niveau marin : actuel & enjeux Anthropocène",
+            "en": "Sea level: present & Anthropocene challenges"
+        },
+        "desc": {
+            "fr": "Du désir du rivage et du Sublime romantique à la lucidité écocritique, raciale et climatique face à un océan qui résiste à toute domestication.",
+            "en": "From the lure of the sea and the Romantic Sublime to ecocritical, racial, and climatic lucidity before an ocean that resists complete domestication."
+        }
+    }
+]

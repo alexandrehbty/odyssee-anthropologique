@@ -1,0 +1,14 @@
+{
+    "name": "odyssee-anthropologique",
+    "version": "2.0.0",
+    "private": true,
+    "description": "L'Homme et la Mer : Une Odyssée Anthropologique — Architecture V2 Static-First & FAIR",
+    "scripts": {
+        "build:css": "tailwindcss -i ./src/css/input.css -o ./assets/css/tailwind.min.css --minify",
+        "watch:css": "tailwindcss -i ./src/css/input.css -o ./assets/css/tailwind.min.css --watch",
+        "serve": "python -m http.server 8000"
+    },
+    "devDependencies": {
+        "tailwindcss": "^3.4.14"
+    }
+}

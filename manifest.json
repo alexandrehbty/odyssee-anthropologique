@@ -1,0 +1,31 @@
+{
+    "name": "L'Homme et la Mer : Une Odyssée Anthropologique",
+    "short_name": "Odyssée Mer",
+    "description": "Exploration anthropologique et spatiale de 15 œuvres majeures autour de la mer, du Paléolithique à l'époque contemporaine.",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "any",
+    "background_color": "#020617",
+    "theme_color": "#020617",
+    "lang": "fr",
+    "categories": [
+        "education",
+        "history",
+        "culture"
+    ],
+    "icons": [
+        {
+            "src": "./assets/img/home/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "./assets/img/home/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}

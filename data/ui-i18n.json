@@ -1,0 +1,78 @@
+{
+    "brand": {
+        "title": {
+            "fr": "L'Homme et la Mer",
+            "en": "Humans & the Sea"
+        },
+        "subtitle": {
+            "fr": "Odyssée Anthropologique",
+            "en": "Anthropological Odyssey"
+        }
+    },
+    "nav": {
+        "home": {
+            "fr": "Accueil",
+            "en": "Home"
+        },
+        "globe": {
+            "fr": "Globe 3D",
+            "en": "3D Globe"
+        },
+        "museum": {
+            "fr": "Musée Virtuel",
+            "en": "Virtual Museum"
+        },
+        "project": {
+            "fr": "Le Projet",
+            "en": "The Project"
+        }
+    },
+    "network": {
+        "online": {
+            "fr": "En ligne",
+            "en": "Online"
+        },
+        "offline": {
+            "fr": "Mode hors-ligne actif",
+            "en": "Offline mode active"
+        },
+        "cachedReady": {
+            "fr": "Prêt hors-ligne",
+            "en": "Ready offline"
+        }
+    },
+    "citation": {
+        "heading": {
+            "fr": "Citer & Exporter (FAIR)",
+            "en": "Cite & Export (FAIR)"
+        },
+        "apa": {
+            "fr": "APA 7",
+            "en": "APA 7"
+        },
+        "chicago": {
+            "fr": "Chicago",
+            "en": "Chicago"
+        },
+        "copy": {
+            "fr": "Copier la citation",
+            "en": "Copy citation"
+        },
+        "copied": {
+            "fr": "Citation copiée",
+            "en": "Citation copied"
+        },
+        "downloadJson": {
+            "fr": "Exporter cette œuvre (JSON)",
+            "en": "Export work (JSON)"
+        },
+        "downloadCorpusJson": {
+            "fr": "Corpus complet (JSON)",
+            "en": "Full corpus (JSON)"
+        },
+        "downloadCsv": {
+            "fr": "Exporter le corpus (CSV)",
+            "en": "Export corpus (CSV)"
+        }
+    }
+}

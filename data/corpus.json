@@ -1,0 +1,1213 @@
+[
+    {
+        "id": 1,
+        "slug": "grotte-cosquer-grand-pingouin",
+        "period": "paleolithic",
+        "themes": [
+            "sacre",
+            "ecocritique"
+        ],
+        "geo": {
+            "iso": "FRA",
+            "country": "France",
+            "lat": 43.2,
+            "lon": 5.35
+        },
+        "dublinCore": {
+            "creator": "Artistes du Gravettien (Paléolithique supérieur)",
+            "date": "v. 27 000 BP",
+            "type": "Art pariétal (peinture au charbon et gravure sur paroi calcaire)",
+            "source": "Grotte Cosquer, Calanques de Marseille (DRASSM / Ministère de la Culture)",
+            "identifier": "https://www.wikidata.org/wiki/Q1136270",
+            "rights": "Patrimoine archéologique — Documentation scientifique",
+            "bibliographicCitation": "Clottes, Jean et Courtin, Jean. La Grotte Cosquer: Peintures et gravures de la caverne engloutie. Seuil, 1994."
+        },
+        "media": {
+            "image": "../assets/img/oeuvres/img_prehist_cosquer.jpg",
+            "iiifManifest": null,
+            "audio": {
+                "fr": "../assets/audio/oeuvre_01_fr.mp3",
+                "en": null
+            },
+            "museumUrl": "https://www.grotte-cosquer.com/"
+        },
+        "content": {
+            "fr": {
+                "shortTitle": "Grotte Cosquer",
+                "title": "Les Grands Pingouins de la Grotte Cosquer",
+                "civil": "Paléolithique supérieur — Gravettien (v. 27 000 BP)",
+                "location": "Calanques de Marseille, France",
+                "concept": "Bestiaire englouti, liminalité chamanique & biodiversité éteinte",
+                "summary": "Sanctuaire pariétal dont l'entrée gît aujourd'hui à 37 m sous la mer, témoignant d'un littoral glaciaire englouti et d'un bestiaire marin sacré.",
+                "analysis": "Située dans les calanques de Marseille, la Grotte Cosquer constitue un unicum archéologique et un témoin direct de la transgression marine post-glaciaire : son entrée, aujourd'hui immergée à 37 mètres de profondeur, rappelle qu'à l'époque gravettienne le niveau de la mer se situait environ 120 mètres plus bas. Sur ses parois, trois Grands Pingouins (Pinguinus impennis) — espèce arctique présente en Méditerranée glaciaire et tragiquement éteinte au milieu du XIXe siècle — cohabitent avec des phoques, des poissons et la faune terrestre classique. Créature amphibie plongeant dans les profondeurs avant de regagner la surface, le Grand Pingouin agit comme un médiateur idéal au cœur d'un sanctuaire souterrain liminal, fixant une relation ambivalente de prédation vitale et de ritualisation qui résonne aujourd'hui avec les inquiétudes climatiques des Blue Humanities."
+            },
+            "en": {
+                "shortTitle": "Cosquer Cave",
+                "title": "The Great Auks of Cosquer Cave",
+                "civil": "Upper Paleolithic — Gravettian (c. 27,000 BP)",
+                "location": "Calanques of Marseille, France",
+                "concept": "Submerged bestiary, shamanic liminality & extinct biodiversity",
+                "summary": "A Paleolithic cave sanctuary whose entrance now lies 37 m underwater, recording a drowned Ice Age coastline and a sacred marine bestiary.",
+                "analysis": "Located in the Calanques of Marseille, Cosquer Cave is an archaeological unicum and a direct archive of post-glacial sea-level rise: its entrance now lies 37 meters below sea level, recalling Ice Age shores roughly 120 meters lower. On its limestone walls, three Great Auks (Pinguinus impennis)—a species hunted to extinction in the mid-19th century—appear alongside seals, fish, and terrestrial game. As an amphibious bird diving into the deep before resurfacing, the Great Auk served as an ideal spiritual mediator inside a liminal underground sanctuary, capturing a dual relationship of vital predation and ritual reverence that strongly resonates with contemporary Blue Humanities concerns."
+            }
+        },
+        "hotspots": [
+            {
+                "x": 48,
+                "y": 46,
+                "label": {
+                    "fr": "Les Grands Pingouins (Pinguinus impennis)",
+                    "en": "The Great Auks (Pinguinus impennis)"
+                },
+                "detail": {
+                    "fr": "Rare témoignage d'une faune marine glaciaire en Méditerranée, éteinte au XIXe siècle sous l'effet de la chasse intensive.",
+                    "en": "Rare record of glacial marine fauna in the Mediterranean, driven to extinction in the 19th century by overhunting."
+                }
+            },
+            {
+                "x": 28,
+                "y": 72,
+                "label": {
+                    "fr": "Un sanctuaire scellé par la montée des eaux",
+                    "en": "A sanctuary sealed by rising seas"
+                },
+                "detail": {
+                    "fr": "La transgression marine post-glaciaire a noyé l'accès original à -37 m, faisant de la grotte une archive climatique millénaire.",
+                    "en": "Post-glacial sea-level rise flooded the original entrance to -37 m, turning the cave into a millennial climate archive."
+                }
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "slug": "petroglyphes-bangudae",
+        "period": "neolithic",
+        "themes": [
+            "sacre",
+            "subsistance"
+        ],
+        "geo": {
+            "iso": "KOR",
+            "country": "South Korea",
+            "lat": 35.61,
+            "lon": 129.2
+        },
+        "dublinCore": {
+            "creator": "Communautés côtières néolithiques et de l'Âge du Bronze",
+            "date": "6000 – 1000 av. J.-C.",
+            "type": "Pétroglyphes rupestres sur falaise de schiste",
+            "source": "Site de Daegok-ri (Bangudae), Ulsan — Trésor national de Corée n° 285",
+            "identifier": "https://www.wikidata.org/wiki/Q4855685",
+            "rights": "Domaine public / Patrimoine national coréen",
+            "bibliographicCitation": "Nelson, Sarah M. The Archaeology of Korea. Cambridge University Press, 1993."
+        },
+        "media": {
+            "image": "../assets/img/oeuvres/img_prehist_bangudae.jpg",
+            "iiifManifest": null,
+            "audio": {
+                "fr": "../assets/audio/oeuvre_02_fr.mp3",
+                "en": null
+            },
+            "museumUrl": "https://www.ulsan.go.kr/s/bangudae/main.ulsan"
+        },
+        "content": {
+            "fr": {
+                "shortTitle": "Pétroglyphes de Bangudae",
+                "title": "Les Pétroglyphes de Bangudae (Chasse à la baleine)",
+                "civil": "Néolithique / Âge du Bronze coréen (6000–1000 av. J.-C.)",
+                "location": "Ulsan, Corée du Sud",
+                "concept": "Chasse maritime organisée & rituel de prédation animiste",
+                "summary": "Encyclopédie cétologique gravée dans la roche mettant en scène embarcations collectives, harpons, flotteurs et logique rituelle du don.",
+                "analysis": "Surplombant la rivière Daegok près d'Ulsan, le panneau monumental de Bangudae constitue l'un des témoignages les plus détaillés de la chasse à la baleine dans la préhistoire mondiale. Cachalots, baleines franches et baleines grises y sont identifiables avec une précision naturaliste saisissante, entourés d'embarcations à plusieurs rameurs, de harpons, de lignes et de flotteurs révélant une coopération technique hautement organisée. Comme le montre l'anthropologue Bradley Tatar, ces gravures ne sont pas de simples manuels cynégétiques : insérées dans une cosmologie animiste, elles visent à négocier symboliquement avec l'âme du cétacé dans une logique de don et de contre-don, tout en faisant aujourd'hui l'objet d'une réappropriation identitaire contemporaine."
+            },
+            "en": {
+                "shortTitle": "Bangudae Petroglyphs",
+                "title": "The Bangudae Petroglyphs (Prehistoric Whaling)",
+                "civil": "Korean Neolithic / Bronze Age (6000–1000 BCE)",
+                "location": "Ulsan, South Korea",
+                "concept": "Organized marine hunting & animist predation ritual",
+                "summary": "A stone cetological encyclopedia depicting multi-oared boats, harpoons, floats, and ritual reciprocity with sea giants.",
+                "analysis": "Overlooking the Daegok River near Ulsan, the monumental Bangudae cliff panel preserves one of the world's richest prehistoric depictions of whaling. Sperm whales, right whales, and gray whales are rendered with remarkable anatomical accuracy alongside crewed boats, harpoons, lines, and floats pointing to sophisticated cooperative hunting. As anthropologist Bradley Tatar argues, these carvings were not mere technical manuals: embedded in an animist cosmology, engraving the rock ritually negotiated with the whale's spirit through gift-and-counter-gift reciprocity, while today the site is also mobilized in contemporary cultural identity narratives."
+            }
+        },
+        "hotspots": [
+            {
+                "x": 42,
+                "y": 40,
+                "label": {
+                    "fr": "Précision cétologique",
+                    "en": "Cetological precision"
+                },
+                "detail": {
+                    "fr": "Les silhouettes permettent de distinguer cachalots, baleines grises et baleines franches, parfois percées d'un harpon.",
+                    "en": "Carved silhouettes clearly differentiate sperm, gray, and right whales, some struck by harpoons."
+                }
+            },
+            {
+                "x": 66,
+                "y": 64,
+                "label": {
+                    "fr": "Embarcations et lignes à flotteurs",
+                    "en": "Crewed boats and float lines"
+                },
+                "detail": {
+                    "fr": "La mise en scène des rameurs et des flotteurs témoigne d'une maîtrise collective et technologique de la haute mer.",
+                    "en": "Rowers connected by lines and floats demonstrate advanced maritime cooperation and seafaring technology."
+                }
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "slug": "pecheur-fletan-alta",
+        "period": "neolithic",
+        "themes": [
+            "sacre",
+            "subsistance"
+        ],
+        "geo": {
+            "iso": "NOR",
+            "country": "Norway",
+            "lat": 69.95,
+            "lon": 23.27
+        },
+        "dublinCore": {
+            "creator": "Chasseurs-pêcheurs de l'Arctique (culture d'Alta)",
+            "date": "4200 – 500 av. J.-C.",
+            "type": "Gravure rupestre sur dalle côtière",
+            "source": "Art rupestre d'Alta — Patrimoine mondial de l'UNESCO (n° 352)",
+            "identifier": "https://www.wikidata.org/wiki/Q751269",
+            "rights": "Patrimoine mondial UNESCO — Documentation scientifique",
+            "bibliographicCitation": "Helskog, Knut. Samisk fortid i Alta: The Rock Carvings of Alta. Alta Museum, 2012."
+        },
+        "media": {
+            "image": "../assets/img/oeuvres/img_prehist_alta.jpg",
+            "iiifManifest": null,
+            "audio": {
+                "fr": "../assets/audio/oeuvre_03_fr.mp3",
+                "en": null
+            },
+            "museumUrl": "https://www.altamuseum.no/"
+        },
+        "content": {
+            "fr": {
+                "shortTitle": "Pêche au flétan (Alta)",
+                "title": "Le Pêcheur de Flétan d'Alta",
+                "civil": "Cultures arctiques préhistoriques (4200–500 av. J.-C.)",
+                "location": "Alta, Finnmark, Norvège",
+                "concept": "Chamanisme circumpolaire & Paysage Culturel Maritime",
+                "summary": "Gravure arctique où la ligne de pêche devient axis mundi entre un pêcheur minuscule et un flétan cosmique démesuré.",
+                "analysis": "Classées au patrimoine mondial de l'UNESCO, les gravures rupestres d'Alta dans le Grand Nord norvégien éclairent la cosmologie circumpolaire et le chamanisme saami. La scène emblématique du Pêcheur de Flétan figure un personnage minuscule sur une barque relié par une ligne à un flétan gigantesque — un « poisson-mère » sacré, gardien du monde aquatique inférieur. La ligne de pêche fonctionne comme un axis mundi reliant la surface des vivants aux profondeurs des esprits. Gravées sur des dalles autrefois léchées par les vagues avant le rebond isostatique, ces images inscrivent un véritable « Paysage Culturel Maritime » (Christer Westerdahl, Knut Helskog) où terre, mer et ciel communiquent en permanence."
+            },
+            "en": {
+                "shortTitle": "Halibut Fisher (Alta)",
+                "title": "The Halibut Fisher of Alta",
+                "civil": "Prehistoric Arctic cultures (4200–500 BCE)",
+                "location": "Alta, Finnmark, Norway",
+                "concept": "Circumpolar shamanism & Maritime Cultural Landscape",
+                "summary": "An Arctic rock carving where a fishing line acts as an axis mundi linking a tiny boatman to an oversized sacred halibut.",
+                "analysis": "Inscribed on the UNESCO World Heritage List, the rock art of Alta in northern Norway illuminates circumpolar cosmology and Sámi shamanic traditions. The iconic Halibut Fisher scene shows a tiny figure in a boat connected by a fishing line to a gigantic halibut—a sacred 'mother-fish' and guardian of the aquatic underworld. The fishing line acts as an axis mundi uniting the living surface with the realm of spirits. Carved onto coastal slabs once washed by waves prior to post-glacial isostatic uplift, these panels embody a 'Maritime Cultural Landscape' (Christer Westerdahl, Knut Helskog) where land, sea, and sky meet."
+            }
+        },
+        "hotspots": [
+            {
+                "x": 50,
+                "y": 36,
+                "label": {
+                    "fr": "La ligne comme axis mundi",
+                    "en": "The fishing line as axis mundi"
+                },
+                "detail": {
+                    "fr": "Lien ténu entre la barque à la surface et le monde souterrain marin où le chaman négocie la survie du clan.",
+                    "en": "A tenuous conduit linking the surface boat to the aquatic spirit world where the shaman negotiates survival."
+                }
+            },
+            {
+                "x": 54,
+                "y": 70,
+                "label": {
+                    "fr": "Le flétan démesuré",
+                    "en": "The oversized sacred halibut"
+                },
+                "detail": {
+                    "fr": "La disproportion signale un épisode mythologique et rituel plutôt qu'une scène de pêche ordinaire.",
+                    "en": "Its monumental scale marks a mythological or ritual encounter rather than routine subsistence fishing."
+                }
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "slug": "ulysse-et-les-sirenes",
+        "period": "antiquity",
+        "themes": [
+            "sacre",
+            "pouvoir"
+        ],
+        "geo": {
+            "iso": "GRC",
+            "country": "Greece",
+            "lat": 37.98,
+            "lon": 23.72
+        },
+        "dublinCore": {
+            "creator": "Peintre des Sirènes (atelier attique)",
+            "date": "v. 480–470 av. J.-C.",
+            "type": "Stamnos attique à figures rouges (céramique)",
+            "source": "British Museum, Londres (inv. 1843,1103.31)",
+            "identifier": "https://www.wikidata.org/wiki/Q18914399",
+            "rights": "Domaine public (CC BY-NC-SA / British Museum)",
+            "bibliographicCitation": "Boardman, John. Athenian Red Figure Vases: The Archaic Period. Thames and Hudson, 1975."
+        },
+        "media": {
+            "image": "../assets/img/oeuvres/img_antq_stamnos.jpg",
+            "iiifManifest": null,
+            "audio": {
+                "fr": "../assets/audio/oeuvre_04_fr.mp3",
+                "en": null
+            },
+            "museumUrl": "https://www.britishmuseum.org/collection/object/G_1843-1103-31"
+        },
+        "content": {
+            "fr": {
+                "shortTitle": "Ulysse et les Sirènes",
+                "title": "Stamnos d'Ulysse et des Sirènes",
+                "civil": "Grèce classique — Athènes (v. 480–470 av. J.-C.)",
+                "location": "Athènes, Grèce (conservé au British Museum)",
+                "concept": "Thalassa, mètis rationnelle & piège de l'oubli",
+                "summary": "Vase attique illustrant le chant XII de l'Odyssée : la ruse technique d'Ulysse face à la séduction mortelle de la mer inféconde.",
+                "analysis": "Conservé au British Museum, ce stamnos attique à figures rouges illustre le chant XII de l'Odyssée. Pour les Grecs anciens, Thalassa est un espace ambigu : route vitale du commerce (emporion) et de la thalassocratie, mais aussi « mer inféconde », sans trace ni sépulture, vouée à l'oubli du retour (nostos). Les Sirènes archaïques — oiseaux à tête de femme — promettent la connaissance totale au prix du naufrage. En bouchant les oreilles de ses rameurs à la cire et en se faisant lier au mât, Ulysse fait triompher la mètis (intelligence rusée) et le logos : le mât devient un pilier rationnel qui ancre l'homme grec, curieux de l'abîme mais retenu par la technique pour ne pas se dissoudre dans le chaos marin."
+            },
+            "en": {
+                "shortTitle": "Odysseus and the Sirens",
+                "title": "The Siren Vase (Odysseus and the Sirens)",
+                "civil": "Classical Greece — Athens (c. 480–470 BCE)",
+                "location": "Athens, Greece (British Museum)",
+                "concept": "Thalassa, cunning reason (metis) & the peril of oblivion",
+                "summary": "Attic red-figure stamnos illustrating Book XII of the Odyssey: Odysseus's technical cunning against the fatal allure of the barren sea.",
+                "analysis": "Housed in the British Museum, this Attic red-figure stamnos illustrates Book XII of the Odyssey. For ancient Greeks, Thalassa was deeply ambivalent: a vital corridor of commerce (emporion) and naval power, yet also Homer's 'unharvested sea' of traceless death and forgotten homecoming (nostos). The archaic bird-bodied Sirens promise omniscience at the cost of shipwreck. By plugging his crew's ears with wax while binding himself to the mast, Odysseus enacts the triumph of metis (cunning intelligence) and logos: the mast acts as an axis of rational restraint anchoring human curiosity against dissolution in marine chaos."
+            }
+        },
+        "hotspots": [
+            {
+                "x": 49,
+                "y": 54,
+                "label": {
+                    "fr": "Ulysse lié au mât",
+                    "en": "Odysseus bound to the mast"
+                },
+                "detail": {
+                    "fr": "Le mât agit comme un pilier de stabilité rationnelle (logos) permettant d'écouter l'abîme sans y succomber.",
+                    "en": "The mast serves as a pillar of rational restraint (logos) enabling him to hear the abyss without perishing."
+                }
+            },
+            {
+                "x": 26,
+                "y": 32,
+                "label": {
+                    "fr": "Les Sirènes oiseaux-femmes",
+                    "en": "Bird-bodied Sirens"
+                },
+                "detail": {
+                    "fr": "Dans l'Antiquité grecque, les Sirènes sont des oiseaux à visage féminin incarnant la séduction mortelle du savoir total.",
+                    "en": "In ancient Greek iconography, Sirens are winged bird-women embodying the deadly allure of total knowledge."
+                }
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "slug": "vase-pecheur-moche",
+        "period": "antiquity",
+        "themes": [
+            "sacre",
+            "ecocritique"
+        ],
+        "geo": {
+            "iso": "PER",
+            "country": "Peru",
+            "lat": -8.11,
+            "lon": -79.03
+        },
+        "dublinCore": {
+            "creator": "Céramistes de la culture Moche",
+            "date": "100 – 800 apr. J.-C.",
+            "type": "Vase à anse en étrier (céramique moulée et peinte)",
+            "source": "Côte nord du Pérou (collections Museo Larco, Lima)",
+            "identifier": "https://www.wikidata.org/wiki/Q208109",
+            "rights": "Domaine public / Documentation muséale",
+            "bibliographicCitation": "McClelland, Donna et al. Moche Fineline Painting. UCLA, 2007."
+        },
+        "media": {
+            "image": "../assets/img/oeuvres/img_antq_moche.jpg",
+            "iiifManifest": null,
+            "audio": {
+                "fr": "../assets/audio/oeuvre_05_fr.mp3",
+                "en": null
+            },
+            "museumUrl": "https://artmuseum.princeton.edu/art/collections/objects/57131"
+        },
+        "content": {
+            "fr": {
+                "shortTitle": "Vase Pêcheur Moche",
+                "title": "Vase Moche : Pêcheur sur Caballito de Totora",
+                "civil": "Culture Moche — Côte nord du Pérou (100–800 apr. J.-C.)",
+                "location": "Vallée de Moche / Huanchaco, Pérou",
+                "concept": "Réciprocité sacrificielle, courant de Humboldt & aléas El Niño",
+                "summary": "Céramique figurant un caballito de totora, témoin d'une mer mythologique vorace régulée par la guerre rituelle et le sacrifice.",
+                "analysis": "Établie sur la côte nord du Pérou face à la richesse halieutique du courant froid de Humboldt — mais exposée aux bouleversements dévastateurs d'El Niño —, la culture Moche conçoit l'océan Pacifique comme un champ de bataille cosmologique. Le dieu principal Ai Apaec y combat des créatures marines monstrueuses pour préserver l'équilibre climatique. Ce vase représentant un pêcheur sur un bateau de roseaux tressés (Caballito de Totora, toujours utilisé aujourd'hui à Huanchaco) révèle que la navigation n'était pas seulement utilitaire : dans une logique de réciprocité violente, pêche et guerre rituelle étaient analogues, et l'océan exigeait le sacrifice pour continuer d'offrir ses ressources."
+            },
+            "en": {
+                "shortTitle": "Moche Fisherman Vessel",
+                "title": "Moche Vessel: Fisherman on a Caballito de Totora",
+                "civil": "Moche Culture — North Coast of Peru (100–800 CE)",
+                "location": "Moche Valley / Huanchaco, Peru",
+                "concept": "Sacrificial reciprocity, Humboldt Current & El Niño upheaval",
+                "summary": "Ceramic stirrup-spout vessel depicting a reed watercraft in a cosmology where a voracious ocean demands ritual reciprocity.",
+                "analysis": "Flourishing along Peru's north coast beside the nutrient-rich Humboldt Current—yet vulnerable to catastrophic El Niño anomalies—the Moche envisioned the Pacific Ocean as a mythological battlefield. Their supreme deity Ai Apaec fought monstrous sea beings to maintain climatic order. Depicting a fisherman aboard a bundled reed craft (Caballito de Totora, still paddled today in Huanchaco), this ceramic reveals that watercraft were ritual as well as utilitarian vehicles: in a fierce logic of reciprocity, fishing mirrored warfare, and the sea demanded blood offerings to sustain human life."
+            }
+        },
+        "hotspots": [
+            {
+                "x": 52,
+                "y": 62,
+                "label": {
+                    "fr": "Le Caballito de Totora",
+                    "en": "The Caballito de Totora"
+                },
+                "detail": {
+                    "fr": "Embarcation en tiges de roseaux tressées attestant une continuité technologique remarquable jusqu'aux pêcheurs actuels de Huanchaco.",
+                    "en": "Woven reed craft demonstrating extraordinary technological continuity with today's fishermen in Huanchaco."
+                }
+            },
+            {
+                "x": 46,
+                "y": 32,
+                "label": {
+                    "fr": "Équilibre climatique et sacrifice",
+                    "en": "Climatic order and ritual sacrifice"
+                },
+                "detail": {
+                    "fr": "Face aux dérèglements d'El Niño, l'iconographie Moche lie pêche, capture rituelle et apaisement des puissances marines.",
+                    "en": "Confronted with El Niño disruptions, Moche iconography links fishing, ritual capture, and appeasing oceanic forces."
+                }
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "slug": "miroir-tlv-han",
+        "period": "antiquity",
+        "themes": [
+            "sacre",
+            "pouvoir"
+        ],
+        "geo": {
+            "iso": "CHN",
+            "country": "China",
+            "lat": 34.26,
+            "lon": 108.94
+        },
+        "dublinCore": {
+            "creator": "Fondeurs impériaux de la dynastie Han",
+            "date": "206 av. J.-C. – 220 apr. J.-C.",
+            "type": "Miroir cosmologique en bronze coulé (motif TLV)",
+            "source": "Dynastie Han (ex. Metropolitan Museum of Art / Art Institute of Chicago)",
+            "identifier": "https://www.wikidata.org/wiki/Q7670917",
+            "rights": "Domaine public (CC0)",
+            "bibliographicCitation": "Loewe, Michael. Ways to Paradise. SMU Press, 1979."
+        },
+        "media": {
+            "image": "../assets/img/oeuvres/img_antq_han.jpg",
+            "iiifManifest": null,
+            "audio": {
+                "fr": "../assets/audio/oeuvre_06_fr.mp3",
+                "en": null
+            },
+            "museumUrl": "https://www.metmuseum.org/art/collection/search/53937"
+        },
+        "content": {
+            "fr": {
+                "shortTitle": "Miroir TLV Han",
+                "title": "Miroir cosmologique en bronze dit « TLV »",
+                "civil": "Dynastie Han (206 av. J.-C. – 220 apr. J.-C.)",
+                "location": "Chang'an (Xi'an), Chine",
+                "concept": "Géométrie cosmologique, Qi fluctuant & îles des Immortels",
+                "summary": "Diagramme de bronze ordonnant Terre carrée, Ciel circulaire et marges marines où résident les Immortels taoïstes.",
+                "analysis": "Sous la dynastie Han, le miroir de bronze à motifs géométriques « TLV » transpose la mer sur un plan cosmologique abstrait. Le carré central figure la Terre (l'Empire du Milieu) et le cercle extérieur le Ciel, tandis que les bordures de vagues et de nuages stylisés (yunqi) matérialisent la Grande Mer Orientale, frontière mystérieuse séparant les humains des îles mythiques des Immortels (Penglai, Fangzhang, Yingzhou). Encadrée par les quatre animaux cardinaux et les repères du jeu divinatoire liubo, l'immensité océanique cesse d'être un chaos terrifiant pour devenir un instrument de navigation spirituelle et alchimique permettant à l'âme de s'orienter dans le cosmos."
+            },
+            "en": {
+                "shortTitle": "Han TLV Mirror",
+                "title": "Han Dynasty Cosmological 'TLV' Bronze Mirror",
+                "civil": "Han Dynasty (206 BCE – 220 CE)",
+                "location": "Chang'an (Xi'an), China",
+                "concept": "Cosmological geometry, flowing Qi & Isles of the Immortals",
+                "summary": "A cast bronze cosmogram ordering the square Earth, circular Heaven, and marine margins housing Daoist Immortals.",
+                "analysis": "During China's Han dynasty, bronze 'TLV' mirrors translated the sea into an abstract cosmological diagram. The central square represents Earth (the Middle Kingdom) and the outer circle Heaven, while stylized wave and cloud scrolls (yunqi) along the rim signify the Great Eastern Sea separating mortals from the mythical Isles of the Immortals (Penglai, Fangzhang, Yingzhou). Framed by the four directional animals and divinatory liubo markings, the vast ocean is domesticated through geometry into a spiritual compass guiding the soul across the universe."
+            }
+        },
+        "hotspots": [
+            {
+                "x": 50,
+                "y": 50,
+                "label": {
+                    "fr": "Terre carrée et marques TLV",
+                    "en": "Square Earth and TLV markers"
+                },
+                "detail": {
+                    "fr": "Le centre carré ordonne l'espace terrestre et cardinal grâce aux repères inspirés du plateau divinatoire liubo.",
+                    "en": "The central square structures terrestrial and cardinal order through markings recalling the liubo divination board."
+                }
+            },
+            {
+                "x": 82,
+                "y": 28,
+                "label": {
+                    "fr": "Bordure de vagues et de nuages (yunqi)",
+                    "en": "Wave and cloud rim (yunqi)"
+                },
+                "detail": {
+                    "fr": "Symbolise les marges maritimes du monde connu, domaine fluctuant du Qi et horizon des îles des Immortels.",
+                    "en": "Signifies the marine edges of the cosmos, realm of flowing Qi and horizon of the Isles of the Immortals."
+                }
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "slug": "tabula-rogeriana-al-idrisi",
+        "period": "middleages",
+        "themes": [
+            "cartographie",
+            "globalisation"
+        ],
+        "geo": {
+            "iso": "ITA",
+            "country": "Italy",
+            "lat": 38.11,
+            "lon": 13.36
+        },
+        "dublinCore": {
+            "creator": "Muhammad al-Idrisi (commanditaire : Roger II de Sicile)",
+            "date": "1154",
+            "type": "Planisphère et traité géographique (Kitab Nuzhat al-Mushtaq)",
+            "source": "Palerme, Royaume normand de Sicile (copies BnF / Bodleian Library)",
+            "identifier": "https://www.wikidata.org/wiki/Q739304",
+            "rights": "Domaine public (CC0)",
+            "bibliographicCitation": "Ducène, Jean-Charles. Le livre de Roger d'al-Idrisi. Brepols, 2023."
+        },
+        "media": {
+            "image": "../assets/img/oeuvres/img_moyag_rogeriana.jpg",
+            "iiifManifest": null,
+            "audio": {
+                "fr": "../assets/audio/oeuvre_07_fr.mp3",
+                "en": null
+            },
+            "museumUrl": "https://digital.bodleian.ox.ac.uk/objects/ced0d8bd-1019-4af2-9086-e411115f1507/"
+        },
+        "content": {
+            "fr": {
+                "shortTitle": "Tabula Rogeriana",
+                "title": "La Tabula Rogeriana (Livre de Roger)",
+                "civil": "Muhammad al-Idrisi — Sicile normande (1154)",
+                "location": "Palerme, Italie",
+                "concept": "Système circulatoire de l'Oekoumène & proto-thalassologie",
+                "summary": "Synthèse cartographique interculturelle orientée au Sud faisant de la Méditerranée et de l'Océan Indien des routes connectant les mondes.",
+                "analysis": "Réalisée en 1154 à Palerme par le géographe arabe Al-Idrisi pour le roi normand Roger II de Sicile, la Tabula Rogeriana rompt avec les mappemondes symboliques médiévales en « T dans l'O ». Fondée sur une enquête empirique mêlant héritage ptoléméen, savoirs des navigateurs de l'Océan Indien et récits de voyageurs, cette carte orientée avec le Sud en haut représente côtes, îles, ports, distances et climats avec une rigueur remarquable. La Méditerranée et l'Océan Indien n'y sont plus des barrières infranchissables, mais un véritable système circulatoire liquide — une « thalassologie » avant la lettre unissant les mondes latin, byzantin et islamique."
+            },
+            "en": {
+                "shortTitle": "Tabula Rogeriana",
+                "title": "The Tabula Rogeriana (Book of Roger)",
+                "civil": "Muhammad al-Idrisi — Norman Sicily (1154)",
+                "location": "Palermo, Italy",
+                "concept": "Circulatory Oikoumene & early thalassology",
+                "summary": "An intercultural south-oriented world map transforming the Mediterranean and Indian Ocean into corridors connecting civilizations.",
+                "analysis": "Completed in 1154 in Palermo by Arab geographer Al-Idrisi for Norman King Roger II of Sicily, the Tabula Rogeriana departed sharply from symbolic medieval T-and-O maps. Synthesizing Ptolemaic science, Indian Ocean navigational knowledge, and traveler reports, this south-oriented map charts coastlines, islands, ports, and climatic zones with empirical precision. Here the Mediterranean and Indian Ocean cease to be impassable barriers and emerge as a unified liquid circulatory system—an early 'thalassology' linking Latin, Byzantine, and Islamic worlds."
+            }
+        },
+        "hotspots": [
+            {
+                "x": 52,
+                "y": 42,
+                "label": {
+                    "fr": "Orientation Sud en haut",
+                    "en": "South-up orientation"
+                },
+                "detail": {
+                    "fr": "Suivant la convention cartographique arabe médiévale, l'Afrique et l'Océan Indien occupent la partie supérieure du planisphère.",
+                    "en": "Following medieval Arab cartographic convention, Africa and the Indian Ocean sit in the upper portion of the map."
+                }
+            },
+            {
+                "x": 36,
+                "y": 56,
+                "label": {
+                    "fr": "La Méditerranée comme trait d'union",
+                    "en": "The Mediterranean as liquid corridor"
+                },
+                "detail": {
+                    "fr": "Les îles, golfes et ports sont relevés comme un réseau de circulation des savoirs et des échanges à travers l'Oekoumène.",
+                    "en": "Islands, gulfs, and harbors form an interconnected network carrying knowledge and commerce across the Oikoumene."
+                }
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "slug": "tapisserie-de-bayeux",
+        "period": "middleages",
+        "themes": [
+            "pouvoir",
+            "logistique"
+        ],
+        "geo": {
+            "iso": "FRA",
+            "country": "France",
+            "lat": 49.27,
+            "lon": -0.7
+        },
+        "dublinCore": {
+            "creator": "Ateliers anglo-normands (commanditaire probable : Odon de Bayeux)",
+            "date": "v. 1070 (XIe siècle)",
+            "type": "Broderie de laine sur toile de lin (68,38 m × 0,50 m)",
+            "source": "Musée de la Tapisserie de Bayeux — Registre Mémoire du monde UNESCO",
+            "identifier": "https://www.wikidata.org/wiki/Q184746",
+            "rights": "Domaine public (CC0)",
+            "bibliographicCitation": "Wilson, David M. The Bayeux Tapestry. Thames & Hudson, 1985."
+        },
+        "media": {
+            "image": "../assets/img/oeuvres/img_moyag_bayeux.jpg",
+            "iiifManifest": null,
+            "audio": {
+                "fr": "../assets/audio/oeuvre_08_fr.mp3",
+                "en": null
+            },
+            "museumUrl": "https://www.bayeuxmuseum.com/"
+        },
+        "content": {
+            "fr": {
+                "shortTitle": "Tapisserie de Bayeux",
+                "title": "La Tapisserie de Bayeux (La traversée de la Manche)",
+                "civil": "Monde anglo-normand (v. 1070)",
+                "location": "Bayeux, Normandie, France",
+                "concept": "Infrastructure militaire, logistique amphibie & propagande",
+                "summary": "Reportage brodé détaillant la construction navale à clins, l'embarquement des chevaux et la conquête amphibie de 1066.",
+                "analysis": "Contrepoint brutalement pragmatique à la géographie savante d'Al-Idrisi, la Tapisserie de Bayeux documente avec une minutie technique exceptionnelle l'opération amphibie de Guillaume de Normandie en 1066. De l'abattage des chênes à la construction à clins héritée des longships vikings, jusqu'à l'embarquement des destriers, des armes et des tonneaux, la Manche (Mare Britannicum) n'est plus un paysage contemplatif : c'est une infrastructure militaire et un défi logistique à franchir pour redessiner l'Europe. Les figures de proue en têtes de dragons trahissent toutefois la persistance de croyances apotropaïques destinées à conjurer les esprits marins."
+            },
+            "en": {
+                "shortTitle": "Bayeux Tapestry",
+                "title": "The Bayeux Tapestry (Crossing the English Channel)",
+                "civil": "Anglo-Norman world (c. 1070)",
+                "location": "Bayeux, Normandy, France",
+                "concept": "Military infrastructure, amphibious logistics & propaganda",
+                "summary": "Monumental embroidery detailing clinker shipbuilding, warhorse embarkation, and the amphibious conquest of 1066.",
+                "analysis": "Offering a stark, pragmatic counterpoint to Al-Idrisi's scholarly synthesis, the Bayeux Tapestry documents Duke William of Normandy's 1066 amphibious invasion with remarkable technical precision. From felling timber and building clinker hulls descended from Viking longships to loading warhorses, armor, and casks, the English Channel (Mare Britannicum) appears not as scenery but as a hazardous military bridge to overcome. Yet dragon-headed prows betray lingering apotropaic beliefs meant to ward off both enemies and sea spirits."
+            }
+        },
+        "hotspots": [
+            {
+                "x": 34,
+                "y": 46,
+                "label": {
+                    "fr": "Coques à clins et figures de proue",
+                    "en": "Clinker hulls and dragon figureheads"
+                },
+                "detail": {
+                    "fr": "Héritiers directs des longships scandinaves, les navires associent efficacité logistique et proues apotropaïques.",
+                    "en": "Direct heirs to Viking longships, these vessels combine naval logistics with apotropaic dragon prows."
+                }
+            },
+            {
+                "x": 70,
+                "y": 58,
+                "label": {
+                    "fr": "Transport de la cavalerie",
+                    "en": "Cavalry embarkation"
+                },
+                "detail": {
+                    "fr": "Le franchissement maritime avec chevaux et approvisionnements démontre une capacité organisationnelle collective hors norme.",
+                    "en": "Ferrying warhorses and supplies across the Channel showcases extraordinary medieval amphibious planning."
+                }
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "slug": "douze-vues-de-l-eau-ma-yuan",
+        "period": "middleages",
+        "themes": [
+            "sublime",
+            "ecocritique"
+        ],
+        "geo": {
+            "iso": "CHN",
+            "country": "China",
+            "lat": 30.27,
+            "lon": 120.15
+        },
+        "dublinCore": {
+            "creator": "Ma Yuan (attribué à) ; calligraphies de l'Impératrice Yang",
+            "date": "XIIe – XIIIe siècle (dynastie Song du Sud)",
+            "type": "Album de douze feuilles, encre et couleurs légères sur soie",
+            "source": "Musée du Palais (Cité interdite), Pékin",
+            "identifier": "https://www.wikidata.org/wiki/Q10935689",
+            "rights": "Domaine public (CC0)",
+            "bibliographicCitation": "Sirén, Osvald. Chinese Painting. Hacker Art Books, 1973."
+        },
+        "media": {
+            "image": "../assets/img/oeuvres/img_moyag_mayuan.jpg",
+            "iiifManifest": null,
+            "audio": {
+                "fr": "../assets/audio/oeuvre_09_fr.mp3",
+                "en": null
+            },
+            "museumUrl": "https://intl.dpm.org.cn/Ceramics/148499.html"
+        },
+        "content": {
+            "fr": {
+                "shortTitle": "Douze Vues de l'Eau",
+                "title": "Douze Vues de l'Eau (Shui Tu)",
+                "civil": "Ma Yuan — Dynastie Song du Sud (XIIe–XIIIe s.)",
+                "location": "Hangzhou, Chine",
+                "concept": "Esthétique du flux, Dao & effacement anthropocentrique",
+                "summary": "Album sur soie où l'eau devient sujet autonome et métaphysique, débarrassé de tout navire, rivage ou présence humaine.",
+                "analysis": "Attribué au peintre de cour Ma Yuan sous les Song du Sud et annoté par l'Impératrice Yang, l'album Douze Vues de l'Eau (Shui Tu) opère une rupture anthropologique majeure. Là où la tradition occidentale définit l'eau par ses rivages ou ses usages humains, Ma Yuan supprime presque totalement bateaux, côtes et personnages pour peindre l'eau pour elle-même : calme plat, remous, vagues furieuses ou brumes mouvantes. Nourrie de taoïsme et de bouddhisme Chan, cette étude virtuose de l'encre fait de l'eau la manifestation visible du Dao et du Qi — souple mais invincible — préfigurant une sensibilité écocentrée où l'humain s'efface devant la dynamique propre des éléments."
+            },
+            "en": {
+                "shortTitle": "Twelve Views of Water",
+                "title": "Twelve Views of Water (Shui Tu)",
+                "civil": "Ma Yuan — Southern Song Dynasty (12th–13th c.)",
+                "location": "Hangzhou, China",
+                "concept": "Aesthetics of flux, Dao & non-anthropocentric contemplation",
+                "summary": "A silk album treating water as an autonomous metaphysical subject stripped of ships, coastlines, and human figures.",
+                "analysis": "Attributed to Southern Song court painter Ma Yuan with poetic inscriptions by Empress Yang, Twelve Views of Water (Shui Tu) marks a profound anthropological turning point. Rather than framing water through coastlines or human utility, Ma Yuan removes ships, shores, and people to depict water in itself—stillness, eddies, surging waves, and shifting mist. Steeped in Daoism and Chan Buddhism, these ink studies render water as the visible embodiment of the Dao and Qi, anticipating an ecocentric sensibility in which humanity recedes to contemplate elemental dynamics."
+            }
+        },
+        "hotspots": [
+            {
+                "x": 50,
+                "y": 55,
+                "label": {
+                    "fr": "L'eau sans rivage ni navire",
+                    "en": "Water without shore or vessel"
+                },
+                "detail": {
+                    "fr": "La disparition de tout repère terrestre place le spectateur face au flux pur, manifestation dynamique du Dao.",
+                    "en": "Removing terrestrial landmarks confronts the viewer directly with pure flux as a manifestation of the Dao."
+                }
+            },
+            {
+                "x": 78,
+                "y": 24,
+                "label": {
+                    "fr": "Calligraphie de l'Impératrice Yang",
+                    "en": "Calligraphy by Empress Yang"
+                },
+                "detail": {
+                    "fr": "Les titres poétiques inscrits sur la soie ancrent la méditation sur les éléments au cœur de la culture de cour des Song.",
+                    "en": "Poetic titles inscribed on the silk anchor elemental contemplation at the heart of Southern Song court culture."
+                }
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "slug": "carte-de-piri-reis",
+        "period": "renaissance",
+        "themes": [
+            "cartographie",
+            "pouvoir",
+            "globalisation"
+        ],
+        "geo": {
+            "iso": "TUR",
+            "country": "Turkey",
+            "lat": 41.01,
+            "lon": 28.98
+        },
+        "dublinCore": {
+            "creator": "Ahmed Muhiddin Piri (Amiral Piri Reis)",
+            "date": "1513",
+            "type": "Portulan enluminé sur parchemin de gazelle",
+            "source": "Palais de Topkapı, Istanbul (redécouvert en 1929)",
+            "identifier": "https://www.wikidata.org/wiki/Q214765",
+            "rights": "Domaine public (CC0)",
+            "bibliographicCitation": "McIntosh, Gregory C. The Piri Reis Map. Georgia, 2000."
+        },
+        "media": {
+            "image": "../assets/img/oeuvres/img_renaiss_pirireis.jpg",
+            "iiifManifest": null,
+            "audio": {
+                "fr": "../assets/audio/oeuvre_10_fr.mp3",
+                "en": null
+            },
+            "museumUrl": "https://www.unesco.org/fr/memory-world/piri-reis-world-map-1513"
+        },
+        "content": {
+            "fr": {
+                "shortTitle": "Carte de Piri Reis",
+                "title": "La Carte du monde de Piri Reis",
+                "civil": "Amiral Piri Reis — Empire ottoman (1513)",
+                "location": "Gallipoli / Istanbul, Turquie",
+                "concept": "Renseignement cartographique, globalisation & discours impérial",
+                "summary": "Portulan stratégique compilant sources portugaises, arabes et une carte perdue de Colomb pour maîtriser la géopolitique atlantique.",
+                "analysis": "Dressée en 1513 par l'amiral et ancien corsaire ottoman Piri Reis et redécouverte au palais de Topkapı en 1929, cette carte n'a rien d'ésotérique : c'est un instrument de hard power et de renseignement stratégique. En compilant des portulans portugais, des cartes arabes et une carte perdue de Christophe Colomb (« le Génois »), Piri Reis démontre la conscience aiguë qu'avait l'Empire ottoman de la géopolitique atlantique naissante. L'océan devient une surface géométrique quantifiable et appropriable dont les notes marginales recensent ressources, routes et populations — participant ainsi à une grille de lecture impériale qui réordonne les spatialités du Nouveau Monde."
+            },
+            "en": {
+                "shortTitle": "Piri Reis Map",
+                "title": "The World Map of Piri Reis",
+                "civil": "Admiral Piri Reis — Ottoman Empire (1513)",
+                "location": "Gallipoli / Istanbul, Turkey",
+                "concept": "Cartographic intelligence, globalization & imperial gaze",
+                "summary": "A strategic portolan synthesizing Portuguese, Arab, and lost Columbian charts to command emerging Atlantic geopolitics.",
+                "analysis": "Compiled in 1513 by Ottoman admiral and former corsair Piri Reis and rediscovered at Topkapı Palace in 1929, this chart is a tool of hard power and geopolitical intelligence. Synthesizing Portuguese portolans, Arab sources, and a lost map by Christopher Columbus ('the Genoese'), it reveals the Ottoman Empire's acute awareness of Atlantic globalization. Here the ocean becomes a geometric, quantifiable, and appropriable surface whose marginalia catalog resources and peoples within an imperial framework reshaping New World spatialities."
+            }
+        },
+        "hotspots": [
+            {
+                "x": 38,
+                "y": 54,
+                "label": {
+                    "fr": "Côtes du Nouveau Monde et sources colombiennes",
+                    "en": "New World coasts & Columbian sources"
+                },
+                "detail": {
+                    "fr": "Les annotations marginales expliquent comment Piri Reis a croisé vingt cartes, dont celle attribuée à Christophe Colomb.",
+                    "en": "Marginal inscriptions explain how Piri Reis synthesized twenty charts, including one attributed to Columbus."
+                }
+            },
+            {
+                "x": 68,
+                "y": 40,
+                "label": {
+                    "fr": "Roses des vents et quadrillage loxodromique",
+                    "en": "Compass roses and rhumb-line grid"
+                },
+                "detail": {
+                    "fr": "Le réseau de lignes de relèvement transforme l'océan en espace calculable et maîtrisable par la raison cartographique.",
+                    "en": "The radiating rhumb-line network turns the ocean into a calculable space mastered by cartographic reason."
+                }
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "slug": "chute-d-icare-brueghel",
+        "period": "renaissance",
+        "themes": [
+            "commerce",
+            "desacralisation",
+            "globalisation"
+        ],
+        "geo": {
+            "iso": "BEL",
+            "country": "Belgium",
+            "lat": 50.84,
+            "lon": 4.35
+        },
+        "dublinCore": {
+            "creator": "D'après Pieter Brueghel l'Ancien",
+            "date": "v. 1558 (copie fin XVIe s.)",
+            "type": "Huile sur toile (transposée de bois)",
+            "source": "Musées royaux des Beaux-Arts de Belgique, Bruxelles",
+            "identifier": "https://www.wikidata.org/wiki/Q785662",
+            "rights": "Domaine public (CC0)",
+            "bibliographicCitation": "Roberts, Keith. Bruegel. Phaidon, 1971."
+        },
+        "media": {
+            "image": "../assets/img/oeuvres/img_renaiss_Brueghel.jpg",
+            "iiifManifest": null,
+            "audio": {
+                "fr": "../assets/audio/oeuvre_11_fr.mp3",
+                "en": null
+            },
+            "museumUrl": "https://fine-arts-museum.be/fr/la-collection/pieter-i-bruegel-la-chute-d-icare"
+        },
+        "content": {
+            "fr": {
+                "shortTitle": "La Chute d'Icare",
+                "title": "Paysage avec la chute d'Icare",
+                "civil": "École flamande — d'après Pieter Brueghel l'Ancien (v. 1558)",
+                "location": "Bruxelles, Belgique",
+                "concept": "Désacralisation utilitaire, commerce & indifférence du monde",
+                "summary": "La noyade mythologique d'Icare reléguée à deux jambes dans un coin tandis que navire marchand, laboureur et pêcheur poursuivent leur labeur.",
+                "analysis": "Conservé aux Musées royaux des Beaux-Arts de Belgique, Paysage avec la chute d'Icare opère une désacralisation radicale et ironique de l'espace maritime. Le drame mythologique annoncé par le titre est relégué à deux jambes dérisoires s'agitant dans l'eau en bas à droite. Au premier plan, le laboureur trace son sillon, le berger regarde ailleurs, le pêcheur tend sa ligne et un grand navire marchand cingle toutes voiles dehors vers sa destination commerciale. Dans la Flandre marchande du XVIe siècle, la mer n'est plus le théâtre des héros homériques : elle est devenue un espace économique utilitaire, indifférent aux tragédies individuelles."
+            },
+            "en": {
+                "shortTitle": "The Fall of Icarus",
+                "title": "Landscape with the Fall of Icarus",
+                "civil": "Flemish School — after Pieter Bruegel the Elder (c. 1558)",
+                "location": "Brussels, Belgium",
+                "concept": "Utilitarian desacralization, trade & worldly indifference",
+                "summary": "Icarus's mythological drowning reduced to tiny thrashing legs while a merchant ship, plowman, and angler carry on unconcerned.",
+                "analysis": "Preserved at the Royal Museums of Fine Arts of Belgium, Landscape with the Fall of Icarus stages an ironic desacralization of the sea. The mythological catastrophe is banished to two tiny legs splashing in the lower right corner, while the plowman works his furrow, the shepherd turns away, the angler tends his line, and a tall merchantman sails briskly on. In 16th-century commercial Flanders, the sea is no longer the arena of Homeric heroes but an economic highway entirely indifferent to individual hubris and tragedy."
+            }
+        },
+        "hotspots": [
+            {
+                "x": 86,
+                "y": 78,
+                "label": {
+                    "fr": "Les jambes d'Icare englouties",
+                    "en": "Icarus's drowning legs"
+                },
+                "detail": {
+                    "fr": "Le héros mythologique est réduit à un détail périphérique noyé dans l'indifférence générale.",
+                    "en": "The mythological protagonist is marginalized into an easily missed splash ignored by everyone."
+                }
+            },
+            {
+                "x": 76,
+                "y": 54,
+                "label": {
+                    "fr": "Le navire marchand toutes voiles dehors",
+                    "en": "The merchant ship under full sail"
+                },
+                "detail": {
+                    "fr": "Symbole de la mer moderne devenue route économique et commerciale structurante du XVIe siècle flamand.",
+                    "en": "Emblem of the early modern sea recast as a commercial artery powering 16th-century Flemish trade."
+                }
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "slug": "pins-et-vagues-ecole-kano",
+        "period": "renaissance",
+        "themes": [
+            "pouvoir",
+            "desacralisation"
+        ],
+        "geo": {
+            "iso": "JPN",
+            "country": "Japan",
+            "lat": 35.67,
+            "lon": 139.76
+        },
+        "dublinCore": {
+            "creator": "École Kanō (période d'Edo / shogunat Tokugawa)",
+            "date": "XVIIe siècle (période d'Edo)",
+            "type": "Paravent monumental (byōbu), pigments minéraux et feuille d'or sur papier",
+            "source": "Japon — École officielle du shogunat Tokugawa",
+            "identifier": "https://www.wikidata.org/wiki/Q1342646",
+            "rights": "Domaine public (CC0)",
+            "bibliographicCitation": "Wheelwright, Carolyn. Word in Flower. Yale, 1989."
+        },
+        "media": {
+            "image": "../assets/img/oeuvres/img_renaiss_Hiroharu.png",
+            "iiifManifest": null,
+            "audio": {
+                "fr": "../assets/audio/oeuvre_12_fr.mp3",
+                "en": null
+            },
+            "museumUrl": "https://www.rct.uk/collection/search#/2/collection/33530/six-panel-folding-screen-painting"
+        },
+        "content": {
+            "fr": {
+                "shortTitle": "Pins et Vagues (Kanō)",
+                "title": "Pins et Vagues (Paravent de l'École Kanō)",
+                "civil": "École Kanō — Shogunat Tokugawa (XVIIe siècle)",
+                "location": "Edo (Tokyo) / Kyoto, Japon",
+                "concept": "Mer domestiquée, décorum confucéen & légitimité politique",
+                "summary": "Vagues stylisées et musculeuses sur fond d'or transformant le tumulte océanique en ornement de l'ordre shogunal.",
+                "analysis": "Peintres officiels du shogunat Tokugawa, les maîtres de l'École Kanō décorent les salles d'audience des châteaux de paravents monumentaux (byōbu) et de portes coulissantes (fusuma). À rebours du lavis méditatif de Ma Yuan, les vagues des Pins et Vagues sont sculpturales, graphiques, presque solides, rehaussées d'azurite et de malachite sur des fonds de feuilles d'or. Associée au pin persistant — emblème de longévité —, la mer tumultueuse ainsi figée proclame la capacité du Shogun à contenir le chaos après un siècle de guerres civiles : l'océan est domestiqué et intégré à une hiérarchie confucéenne de l'ordre politique."
+            },
+            "en": {
+                "shortTitle": "Pines and Waves (Kanō)",
+                "title": "Pines and Waves (Kanō School Folding Screen)",
+                "civil": "Kanō School — Tokugawa Shogunate (17th century)",
+                "location": "Edo (Tokyo) / Kyoto, Japan",
+                "concept": "Domesticated sea, Confucian order & political legitimacy",
+                "summary": "Stylized, muscular waves against gold leaf converting oceanic turbulence into a courtly emblem of shogunal authority.",
+                "analysis": "As official painters of the Tokugawa shogunate, Kanō School masters adorned castle audience halls with monumental folding screens (byōbu) and sliding doors (fusuma). Unlike Ma Yuan's meditative ink washes, these waves are bold, sculptural, and nearly solid, painted in precious mineral pigments against radiant gold leaf. Paired with evergreen pines symbolizing endurance, the frozen surge proclaims the Shogun's power to impose stability after civil war: the wild ocean is domesticated into a Confucian ornament of political hierarchy."
+            }
+        },
+        "hotspots": [
+            {
+                "x": 58,
+                "y": 64,
+                "label": {
+                    "fr": "Vagues stylisées et minérales",
+                    "en": "Sculptural mineral-pigment waves"
+                },
+                "detail": {
+                    "fr": "Figée par un trait graphique puissant, la houle cesse d'être chaotique pour devenir un signe de maîtrise politique.",
+                    "en": "Arrested by assertive brushwork, the swell ceases to signify chaos and instead projects political command."
+                }
+            },
+            {
+                "x": 28,
+                "y": 32,
+                "label": {
+                    "fr": "Feuille d'or et pin persistant",
+                    "en": "Gold leaf and evergreen pine"
+                },
+                "detail": {
+                    "fr": "L'or affirme l'autorité lumineuse des audiences shogunales tandis que le pin incarne la pérennité du pouvoir.",
+                    "en": "Gold leaf radiates courtly authority during shogunal audiences while the pine embodies enduring rule."
+                }
+            }
+        ]
+    },
+    {
+        "id": 13,
+        "slug": "grande-vague-kanagawa",
+        "period": "contemporary",
+        "themes": [
+            "sublime",
+            "globalisation",
+            "ecocritique"
+        ],
+        "geo": {
+            "iso": "JPN",
+            "country": "Japan",
+            "lat": 35.31,
+            "lon": 139.46
+        },
+        "dublinCore": {
+            "creator": "Katsushika Hokusai",
+            "date": "v. 1830–1832",
+            "type": "Estampe ukiyo-e (xylographie polychrome, Bleu de Prusse)",
+            "source": "Trente-six vues du mont Fuji (Metropolitan Museum of Art / British Museum)",
+            "identifier": "https://www.wikidata.org/wiki/Q202902",
+            "rights": "Domaine public (CC0)",
+            "bibliographicCitation": "Calza, Gian Carlo. Hokusai. Phaidon Press, 2003."
+        },
+        "media": {
+            "image": "../assets/img/oeuvres/img_contp_hokusai.jpg",
+            "iiifManifest": null,
+            "audio": {
+                "fr": "../assets/audio/oeuvre_13_fr.mp3",
+                "en": null
+            },
+            "museumUrl": "https://www.metmuseum.org/art/collection/search/45434"
+        },
+        "content": {
+            "fr": {
+                "shortTitle": "La Grande Vague",
+                "title": "Sous la grande vague au large de Kanagawa",
+                "civil": "Katsushika Hokusai — Époque d'Edo tardive (v. 1830)",
+                "location": "Kanagawa, Japon",
+                "concept": "Globalisation du Bleu de Prusse & icône écocritique",
+                "summary": "Estampe au Bleu de Prusse confrontant trois barques rapides fragiles à une vague scélérate aux griffes d'écume.",
+                "analysis": "Issue des Trente-six vues du mont Fuji, l'estampe la plus célèbre de Katsushika Hokusai n'est pas une simple image décorative : elle met en scène le péril imminent de trois barques rapides (oshiokuri-bune) dont les équipages recroquevillés affrontent une vague scélérate aux griffes d'écume, tandis que le Mont Fuji — symbole d'éternité — paraît minuscule dans le creux de la houle. L'emploi massif du Bleu de Prusse, pigment synthétique européen arrivé via les réseaux hollandais et chinois, en fait déjà un objet de la globalisation. Relue aujourd'hui par les Blue Humanities, elle est devenue une icône écocritique de l'Anthropocène rappelant la puissance indomptable de l'océan."
+            },
+            "en": {
+                "shortTitle": "The Great Wave",
+                "title": "Under the Wave off Kanagawa",
+                "civil": "Katsushika Hokusai — Late Edo Period (c. 1830)",
+                "location": "Kanagawa, Japan",
+                "concept": "Prussian Blue globalization & ecocritical icon",
+                "summary": "A Prussian blue woodblock print pitting three fragile express boats against a towering rogue wave with claw-like foam.",
+                "analysis": "From Thirty-Six Views of Mount Fuji, Katsushika Hokusai's iconic print is no serene ornament: it captures three fast delivery boats (oshiokuri-bune) whose crouched crews brace beneath a monstrous rogue wave while Mount Fuji—emblem of eternity—shrinks inside the trough. Printed with synthetic Prussian Blue imported from Europe via Dutch and Chinese trade networks, the work is itself an artifact of globalization. Re-read today through the Blue Humanities, it has become an ecocritical emblem of the Anthropocene, testifying to the ocean's untamable force."
+            }
+        },
+        "hotspots": [
+            {
+                "x": 52,
+                "y": 64,
+                "label": {
+                    "fr": "Le Mont Fuji fragilisé",
+                    "en": "Vulnerable Mount Fuji"
+                },
+                "detail": {
+                    "fr": "Symbole d'éternité et de stabilité réduit à une silhouette minuscule, ironiquement encadrée par le creux de la vague.",
+                    "en": "A symbol of permanence reduced to a tiny silhouette ironically framed inside the wave's trough."
+                }
+            },
+            {
+                "x": 38,
+                "y": 26,
+                "label": {
+                    "fr": "Les griffes d'écume et le Bleu de Prusse",
+                    "en": "Claw-like foam & Prussian Blue"
+                },
+                "detail": {
+                    "fr": "Le pigment synthétique importé d'Europe intensifie la menace d'une vague aujourd'hui associée aux tsunamis et crises climatiques.",
+                    "en": "Synthetic pigment imported from Europe heightens a towering crest now linked with tsunamis and climate upheaval."
+                }
+            },
+            {
+                "x": 42,
+                "y": 72,
+                "label": {
+                    "fr": "Les barques oshiokuri-bune",
+                    "en": "The oshiokuri-bune boats"
+                },
+                "detail": {
+                    "fr": "Trois embarcations de transport rapide de poisson dont les rameurs s'accrochent face au déferlement.",
+                    "en": "Three narrow express fish-transport boats whose rowers huddle tightly against the breaking crest."
+                }
+            }
+        ]
+    },
+    {
+        "id": 14,
+        "slug": "le-moine-au-bord-de-la-mer-friedrich",
+        "period": "contemporary",
+        "themes": [
+            "sublime"
+        ],
+        "geo": {
+            "iso": "DEU",
+            "country": "Germany",
+            "lat": 52.52,
+            "lon": 13.4
+        },
+        "dublinCore": {
+            "creator": "Caspar David Friedrich",
+            "date": "1808 – 1810",
+            "type": "Huile sur toile (110 × 171,5 cm)",
+            "source": "Alte Nationalgalerie, Berlin",
+            "identifier": "https://www.wikidata.org/wiki/Q700161",
+            "rights": "Domaine public (CC0)",
+            "bibliographicCitation": "Grave, Johannes. Caspar David Friedrich. Prestel, 2012."
+        },
+        "media": {
+            "image": "../assets/img/oeuvres/img_contp_friedrich.jpg",
+            "iiifManifest": null,
+            "audio": {
+                "fr": "../assets/audio/oeuvre_14_fr.mp3",
+                "en": null
+            },
+            "museumUrl": "https://recherche.smb.museum/detail/965511/m%c3%b6nch-am-meer"
+        },
+        "content": {
+            "fr": {
+                "shortTitle": "Le Moine (Friedrich)",
+                "title": "Le Moine au bord de la mer",
+                "civil": "Caspar David Friedrich — Romantisme allemand (1808–1810)",
+                "location": "Berlin, Allemagne (mer Baltique)",
+                "concept": "Sublime romantique, Rückenfigur & désir du rivage",
+                "summary": "Horizon abaissé et vide abyssal où une minuscule figure de dos affronte sans médiation l'illimité de la mer et du ciel.",
+                "analysis": "Icône absolue du Romantisme allemand conservée à Berlin, Le Moine au bord de la mer rompt radicalement avec les codes classiques du paysage : ni navire, ni repoussoir, ni récit. En abaissant l'horizon et en vidant la toile pour ne laisser qu'une minuscule silhouette de dos (Rückenfigur) devant une immensité sombre de mer et de ciel, Friedrich donne corps au Sublime de Burke et de Kant — ce mélange de terreur et de fascination devant l'illimité (das Unendliche). Comme l'analyse Alain Corbin dans Le Territoire du vide, la plage s'invente ici comme lieu de solitude ontologique où l'individu moderne éprouve sa finitude face au Néant ou au divin."
+            },
+            "en": {
+                "shortTitle": "Monk by the Sea",
+                "title": "The Monk by the Sea",
+                "civil": "Caspar David Friedrich — German Romanticism (1808–1810)",
+                "location": "Berlin, Germany (Baltic coast)",
+                "concept": "Romantic Sublime, Rückenfigur & the lure of the shore",
+                "summary": "A radically emptied horizon where a tiny back-turned figure confronts the unmediated infinity of dark sea and sky.",
+                "analysis": "An absolute icon of German Romanticism housed in Berlin, The Monk by the Sea breaks completely with classical landscape framing: no ships, no framing trees, no narrative anecdote. Lowering the horizon and emptying the canvas around a minuscule back-turned figure (Rückenfigur), Friedrich visualizes Burke's and Kant's Sublime—terror mingled with awe before the boundless (das Unendliche). As historian Alain Corbin traced in The Lure of the Sea, the shore is reinvented here as a space of existential solitude where the modern self confronts its own finitude."
+            }
+        },
+        "hotspots": [
+            {
+                "x": 23,
+                "y": 79,
+                "label": {
+                    "fr": "La Rückenfigur solitaire",
+                    "en": "The solitary Rückenfigur"
+                },
+                "detail": {
+                    "fr": "Personnage minuscule vu de dos invitant le spectateur à adopter son point de vue face à l'infini.",
+                    "en": "Tiny figure seen from behind, drawing the viewer directly into a solitary confrontation with infinity."
+                }
+            },
+            {
+                "x": 58,
+                "y": 42,
+                "label": {
+                    "fr": "L'illimité (das Unendliche)",
+                    "en": "The boundless (das Unendliche)"
+                },
+                "detail": {
+                    "fr": "Les quatre cinquièmes de la toile sont occupés par un ciel et une mer confondus, incarnation picturale du Sublime.",
+                    "en": "Four-fifths of the canvas dissolve into merged sea and sky, giving visual form to the Romantic Sublime."
+                }
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "slug": "the-gulf-stream-winslow-homer",
+        "period": "contemporary",
+        "themes": [
+            "ecocritique",
+            "globalisation"
+        ],
+        "geo": {
+            "iso": "USA",
+            "country": "United States of America",
+            "lat": 25.0,
+            "lon": -80.0
+        },
+        "dublinCore": {
+            "creator": "Winslow Homer",
+            "date": "1899 (retouché en 1906)",
+            "type": "Huile sur toile (71,4 × 124,8 cm)",
+            "source": "Metropolitan Museum of Art, New York (inv. 06.1234)",
+            "identifier": "https://www.wikidata.org/wiki/Q7738514",
+            "rights": "Domaine public (CC0)",
+            "bibliographicCitation": "Cikovsky, Nicolai Jr. Winslow Homer. Yale University Press, 1995."
+        },
+        "media": {
+            "image": "../assets/img/oeuvres/img_contp_homer.jpg",
+            "iiifManifest": null,
+            "audio": {
+                "fr": "../assets/audio/oeuvre_15_fr.mp3",
+                "en": null
+            },
+            "museumUrl": "https://www.metmuseum.org/fr/art/collection/search/11122"
+        },
+        "content": {
+            "fr": {
+                "shortTitle": "The Gulf Stream",
+                "title": "The Gulf Stream",
+                "civil": "Winslow Homer — Réalisme américain (1899)",
+                "location": "Détroit de Floride / Caraïbes, États-Unis",
+                "concept": "Réalisme tragique, mémoires atlantiques & indifférence océanique",
+                "summary": "Un marin noir à la dérive sur une coque démâtée entourée de requins, allégorie politique et darwinienne d'une mer indifférente.",
+                "analysis": "Peint à l'aube du XXe siècle par Winslow Homer, The Gulf Stream clôt le cycle romantique pour basculer dans un réalisme naturaliste et tragique. Allongé sur un voilier démâté chargé de canne à sucre, un homme noir dérive au milieu des requins tandis qu'une trombe marine s'élève et qu'un navire lointain poursuit sa route sans le voir. Créée après l'échec de la Reconstruction américaine et lors de l'expansion impérialiste dans les Caraïbes, l'œuvre porte une charge politique et raciale aiguë : le Gulf Stream est le courant même de l'histoire atlantique — traite, commerce, tempêtes —, une nature peinte avec virtuosité mais radicalement indifférente à l'abandon humain."
+            },
+            "en": {
+                "shortTitle": "The Gulf Stream",
+                "title": "The Gulf Stream",
+                "civil": "Winslow Homer — American Realism (1899)",
+                "location": "Straits of Florida / Caribbean, United States",
+                "concept": "Tragic realism, Atlantic histories & oceanic indifference",
+                "summary": "A Black sailor adrift on a dismasted hull encircled by sharks—a stark political and Darwinian vision of an indifferent sea.",
+                "analysis": "Painted at the turn of the 20th century by Winslow Homer, The Gulf Stream closes the Romantic era with brutal, post-Romantic realism. Stretched atop a dismasted sloop carrying sugarcane, a Black man drifts amid circling sharks as a waterspout builds on the horizon and a distant sailing ship passes unheeding. Painted after the collapse of Reconstruction and amid U.S. expansion in the Caribbean, the canvas carries intense racial and political weight: the Gulf Stream is the current of Atlantic history itself—slavery, trade, and storms—rendered with virtuosity yet utterly indifferent to human survival."
+            }
+        },
+        "hotspots": [
+            {
+                "x": 48,
+                "y": 52,
+                "label": {
+                    "fr": "L'embarcation démâtée et la canne à sucre",
+                    "en": "Dismasted boat and sugarcane"
+                },
+                "detail": {
+                    "fr": "Les tiges de canne à sucre inscrivent la scène dans l'histoire coloniale, commerciale et esclavagiste de l'Atlantique.",
+                    "en": "Stalks of sugarcane anchor the scene in the colonial, commercial, and slavery-haunted history of the Atlantic."
+                }
+            },
+            {
+                "x": 22,
+                "y": 78,
+                "label": {
+                    "fr": "Requins et lutte darwinienne",
+                    "en": "Sharks and Darwinian survival"
+                },
+                "detail": {
+                    "fr": "À l'opposé de la transcendance romantique, la nature s'affirme ici prédatrice et sourde au sort humain.",
+                    "en": "Far from Romantic transcendence, nature appears predatory and deaf to human suffering."
+                }
+            },
+            {
+                "x": 14,
+                "y": 32,
+                "label": {
+                    "fr": "Le navire indifférent à l'horizon",
+                    "en": "Unheeding ship on the horizon"
+                },
+                "detail": {
+                    "fr": "Un voilier passe au loin sans porter secours, soulignant l'abandon politique et social du naufragé.",
+                    "en": "A distant vessel sails past without intervening, underscoring political and social abandonment."
+                }
+            }
+        ]
+    }
+]

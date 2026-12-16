@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Musée Virtuel — L'Homme et la Mer</title>
+    <meta name="description"
+        content="Catalogue filtrable et fiches muséales détaillées des 15 œuvres de l'Odyssée Maritime, avec métadonnées FAIR Dublin Core.">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="manifest" href="../manifest.json">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap"
+        rel="stylesheet">
+    <!-- Tailwind CSS compilé localement (production 100 % hors-ligne) -->
+    <link rel="stylesheet" href="../assets/css/tailwind.min.css">
+    <link rel="stylesheet" href="../assets/css/theme.css">
+
+    <style>
+        body.museum-gallery {
+            background-color: #ffffff;
+            color: #0f172a;
+        }
+
+        .museum-viewer {
+            background-color: #f8fafc;
+            border: 1px solid #f1f5f9;
+            border-radius: 1.5rem;
+            padding: 1rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: fit-content;
+            min-width: min(100%, 300px);
+            max-width: 100%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        @media (min-width: 768px) {
+            .museum-viewer {
+                border-radius: 2rem;
+                padding: 1.75rem 2.25rem;
+                min-width: 420px;
+            }
+        }
+
+        .museum-art-frame {
+            max-width: 100%;
+            max-height: 50vh;
+            border: 5px solid #ffffff;
+            border-radius: 0.75rem;
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+            object-fit: contain;
+            background-color: #ffffff;
+            display: block;
+        }
+
+        @media (min-width: 768px) {
+            .museum-art-frame {
+                border-width: 7px;
+                border-radius: 1rem;
+                max-height: 54vh;
+            }
+        }
+
+        .museum-drop-cap::first-letter {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 3.1rem;
+            float: left;
+            margin-right: 0.55rem;
+            margin-top: 0.1rem;
+            line-height: 0.92;
+            color: #020617;
+            font-weight: 700;
+        }
+
+        @media (min-width: 768px) {
+            .museum-drop-cap::first-letter {
+                font-size: 3.75rem;
+                margin-right: 0.65rem;
+            }
+        }
+
+        .museum-meta-label {
+            display: block;
+            font-size: 0.62rem;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            color: #94a3b8;
+            margin-bottom: 0.15rem;
+        }
+
+        .museum-meta-value {
+            font-size: 0.875rem;
+            color: #0f172a;
+            line-height: 1.45;
+            margin: 0;
+        }
+
+        .museum-fade-in {
+            animation: museumFade 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+
+        @keyframes museumFade {
+            from {
+                opacity: 0;
+                transform: translateY(6px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .museum-fade-in {
+                animation: none;
+            }
+        }
+    </style>
+</head>
+
+<body class="museum-gallery theme-light antialiased selection:bg-blue-600 selection:text-white">
+    <div id="site-header-mount"></div>
+
+    <main id="main-content" class="min-h-[82vh] max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+        <div id="museum-app" aria-live="polite">
+            <div class="py-16 text-center text-slate-400 text-sm">
+                Chargement du Musée Virtuel…
+            </div>
+        </div>
+    </main>
+
+    <div id="site-footer-mount"></div>
+
+    <script type="module" src="../src/js/museum/museum-spa.js"></script>
+    <script type="module" src="../src/js/museum/citation-export.js"></script>
+    <script type="module">
+        import { initI18n } from '../src/js/core/i18n.js';
+        import { registerServiceWorker } from '../src/js/core/pwa-register.js';
+
+        initI18n();
+        registerServiceWorker();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Homme et la Mer : Une Odyssée Anthropologique</title>
+    <meta name="description"
+        content="Application de médiation culturelle et d'humanités numériques explorant près de 30 000 ans de relations entre les sociétés humaines et l'océan, du Paléolithique à l'époque contemporaine.">
+    <meta name="theme-color" content="#020617">
+    <link rel="manifest" href="./manifest.json">
+
+    <!-- Polices éditoriales : Playfair Display & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap"
+        rel="stylesheet">
+    <!-- Tailwind CSS compilé localement (production 100 % hors-ligne) -->
+    <link rel="stylesheet" href="./assets/css/tailwind.min.css">
+    <link rel="stylesheet" href="./assets/css/theme.css">
+</head>
+
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-blue-600 selection:text-white">
+    <div id="site-header-mount"></div>
+
+    <main id="main-content">
+        <!-- Hero immersif -->
+        <section class="relative min-h-[88vh] flex items-center overflow-hidden abyss-bg border-b border-slate-800/80">
+            <!-- Fond atmosphérique subtil -->
+            <div class="parallax-section absolute inset-0 opacity-25 pointer-events-none"
+                style="background-image: radial-gradient(circle at 20% 25%, rgba(37, 99, 235, 0.35), transparent 45%), radial-gradient(circle at 80% 70%, rgba(14, 165, 233, 0.22), transparent 50%);"
+                aria-hidden="true"></div>
+
+            <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 py-20 lg:py-28 w-full">
+                <div class="max-w-3xl animate-fade-in-up">
+                    <p id="hero-kicker"
+                        class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase tracking-[0.16em] bg-blue-600/20 text-blue-300 border border-blue-500/30 mb-6">
+                        Humanités Numériques &amp; Blue Humanities
+                    </p>
+
+                    <h1 id="hero-title"
+                        class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-slate-50 leading-[1.12] mb-6">
+                        L’Homme et la Mer :<br>
+                        <span class="italic font-medium text-blue-400">Une Odyssée Anthropologique</span>
+                    </h1>
+
+                    <p id="hero-subtitle" class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mb-10">
+                        Des sanctuaires glaciaires de la Grotte Cosquer aux courants atlantiques de Winslow Homer,
+                        explorez comment 15 œuvres majeures — de l’Europe à l’Asie orientale et aux Amériques —
+                        racontent près de 30&nbsp;000 ans de métamorphoses du regard humain sur l’océan.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-4">
+                        <a id="hero-cta-globe" href="./pages/globe.html"
+                            class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm sm:text-base shadow-lg shadow-blue-950/60 transition">
+                            <span>Explorer le Globe 3D</span>
+                            <span aria-hidden="true">→</span>
+                        </a>
+
+                        <a id="hero-cta-museum" href="./pages/musee.html"
+                            class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full glass-panel hover:border-blue-400/60 text-slate-100 font-semibold text-sm sm:text-base transition">
+                            <span>Entrer au Musée Virtuel</span>
+                        </a>
+
+                        <a id="hero-cta-project" href="./pages/projet.html"
+                            class="inline-flex items-center gap-2 px-4 py-3 text-sm font-medium text-blue-300 hover:text-blue-200 underline underline-offset-4 transition">
+                            Démarche scientifique
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Indicateurs clés du corpus -->
+                <dl id="hero-stats"
+                    class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-14 pt-10 border-t border-slate-800/80 max-w-4xl">
+                    <div class="glass-panel rounded-xl p-4">
+                        <dt class="text-xs uppercase tracking-wider text-slate-400" data-stat="span-label">Arc
+                            chronologique</dt>
+                        <dd class="font-display text-2xl font-bold text-slate-50 mt-1">~30 000 ans</dd>
+                    </div>
+                    <div class="glass-panel rounded-xl p-4">
+                        <dt class="text-xs uppercase tracking-wider text-slate-400" data-stat="periods-label">Époques
+                            clés</dt>
+                        <dd id="stat-periods-count" class="font-display text-2xl font-bold text-blue-400 mt-1">6</dd>
+                    </div>
+                    <div class="glass-panel rounded-xl p-4">
+                        <dt class="text-xs uppercase tracking-wider text-slate-400" data-stat="works-label">Œuvres
+                            analysées</dt>
+                        <dd id="stat-works-count" class="font-display text-2xl font-bold text-slate-50 mt-1">15</dd>
+                    </div>
+                    <div class="glass-panel rounded-xl p-4">
+                        <dt class="text-xs uppercase tracking-wider text-slate-400" data-stat="standards-label">
+                            Standards ouverts</dt>
+                        <dd class="font-display text-2xl font-bold text-blue-400 mt-1">FAIR / DC</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- Parcours des 6 époques (généré dynamiquement depuis data/periods.json) -->
+        <section id="parcours-epoques" class="py-20 sm:py-24 bg-slate-50 text-slate-900">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8">
+                <div class="max-w-3xl mb-12">
+                    <p id="periods-kicker" class="text-xs font-bold uppercase tracking-[0.16em] text-blue-600 mb-3">
+                        Parcours diachronique
+                    </p>
+                    <h2 id="periods-heading" class="font-display text-3xl sm:text-4xl font-bold text-slate-900 mb-4">
+                        Six grandes mutations du rapport à l’océan
+                    </h2>
+                    <p id="periods-intro" class="text-slate-600 text-base sm:text-lg">
+                        Sélectionnez une période pour ouvrir le globe interactif directement calibré sur son littoral,
+                        son niveau marin et ses foyers culturels.
+                    </p>
+                </div>
+
+                <div id="periods-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" aria-live="polite">
+                    <div class="rounded-2xl border border-slate-200 bg-white p-6 text-slate-500 text-sm">
+                        Chargement des époques...
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Entrées transversales par thèmes (générées depuis data/themes.json) -->
+        <section id="themes-transversaux" class="py-20 bg-slate-950 text-slate-100 border-t border-slate-800/80">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+                    <div class="max-w-2xl">
+                        <p id="themes-kicker" class="text-xs font-bold uppercase tracking-[0.16em] text-blue-400 mb-3">
+                            Traversées thématiques
+                        </p>
+                        <h2 id="themes-heading" class="font-display text-3xl sm:text-4xl font-bold text-slate-50 mb-3">
+                            Relier les œuvres au-delà des siècles
+                        </h2>
+                        <p id="themes-intro" class="text-slate-400 text-base">
+                            Filtrez instantanément le globe 3D ou le catalogue du musée selon six grandes clés de
+                            lecture anthropologiques.
+                        </p>
+                    </div>
+                    <a id="themes-all-link" href="./pages/musee.html"
+                        class="inline-flex items-center gap-2 text-sm font-semibold text-blue-400 hover:text-blue-300 transition">
+                        <span>Voir tout le catalogue (15 œuvres)</span>
+                        <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+
+                <div id="themes-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+            </div>
+        </section>
+
+        <!-- Aperçu rapide d'œuvres phares (généré depuis data/corpus.json) -->
+        <section class="py-20 bg-slate-900/70 border-t border-slate-800/80">
+            <div class="max-w-7xl mx-auto px-5 sm:px-8">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+                    <div>
+                        <p id="featured-kicker"
+                            class="text-xs font-bold uppercase tracking-[0.16em] text-blue-400 mb-2">
+                            Aperçu du corpus
+                        </p>
+                        <h2 id="featured-heading" class="font-display text-3xl font-bold text-slate-50">
+                            Trois jalons emblématiques
+                        </h2>
+                    </div>
+                    <a id="featured-compare-link" href="./pages/musee.html?compare=8,9"
+                        class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-blue-500/40 bg-blue-600/15 hover:bg-blue-600/25 text-blue-200 text-sm font-medium transition">
+                        Mettre en regard : Bayeux vs Ma Yuan →
+                    </a>
+                </div>
+
+                <div id="featured-works" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+            </div>
+        </section>
+    </main>
+
+    <div id="site-footer-mount"></div>
+
+    <script type="module">
+        import { initI18n } from './src/js/core/i18n.js';
+        import { registerServiceWorker } from './src/js/core/pwa-register.js';
+        import {
+            loadAllData,
+            getLocalizedField,
+            getWorkContent,
+            resolvePath,
+        } from './src/js/core/data-loader.js';
+        import { initLayout, getCurrentLang } from './src/js/core/layout.js';
+
+        initI18n();
+        registerServiceWorker();
+        initLayout({ activePage: 'home' });
+
+        const HOME_COPY = {
+            fr: {
+                kicker: 'Humanités Numériques & Blue Humanities',
+                titleHtml: 'L’Homme et la Mer :<br><span class="italic font-medium text-blue-400">Une Odyssée Anthropologique</span>',
+                subtitle:
+                    'Des sanctuaires glaciaires de la Grotte Cosquer aux courants atlantiques de Winslow Homer, explorez comment 15 œuvres majeures — de l’Europe à l’Asie orientale et aux Amériques — racontent près de 30 000 ans de métamorphoses du regard humain sur l’océan.',
+                ctaGlobe: 'Explorer le Globe 3D',
+                ctaMuseum: 'Entrer au Musée Virtuel',
+                ctaProject: 'Démarche scientifique',
+                stats: {
+                    span: 'Arc chronologique',
+                    periods: 'Époques clés',
+                    works: 'Œuvres analysées',
+                    standards: 'Standards ouverts',
+                },
+                periodsKicker: 'Parcours diachronique',
+                periodsHeading: 'Six grandes mutations du rapport à l’océan',
+                periodsIntro:
+                    'Sélectionnez une période pour ouvrir le globe interactif directement calibré sur son littoral, son niveau marin et ses foyers culturels.',
+                openPeriod: 'Ouvrir sur le Globe 3D',
+                workSingular: 'œuvre',
+                workPlural: 'œuvres',
+                themesKicker: 'Traversées thématiques',
+                themesHeading: 'Relier les œuvres au-delà des siècles',
+                themesIntro:
+                    'Filtrez instantanément le globe 3D ou le catalogue du musée selon six grandes clés de lecture anthropologiques.',
+                themesAll: 'Voir tout le catalogue (15 œuvres)',
+                viewOnGlobe: 'Sur le Globe',
+                viewInMuseum: 'Au Musée',
+                featuredKicker: 'Aperçu du corpus',
+                featuredHeading: 'Trois jalons emblématiques',
+                featuredCompare: 'Mettre en regard : Bayeux vs Ma Yuan →',
+                readAnalysis: 'Lire la fiche complète',
+            },
+            en: {
+                kicker: 'Digital Humanities & Blue Humanities',
+                titleHtml: 'Humans & the Sea:<br><span class="italic font-medium text-blue-400">An Anthropological Odyssey</span>',
+                subtitle:
+                    'From the Ice Age sanctuary of Cosquer Cave to Winslow Homer’s Atlantic currents, explore how 15 landmark works—spanning Europe, East Asia, and the Americas—trace nearly 30,000 years of humanity’s evolving gaze upon the ocean.',
+                ctaGlobe: 'Explore the 3D Globe',
+                ctaMuseum: 'Enter Virtual Museum',
+                ctaProject: 'Scientific methodology',
+                stats: {
+                    span: 'Time span',
+                    periods: 'Key eras',
+                    works: 'Analyzed works',
+                    standards: 'Open standards',
+                },
+                periodsKicker: 'Diachronic journey',
+                periodsHeading: 'Six major shifts in our relationship with the ocean',
+                periodsIntro:
+                    'Select an era to launch the interactive 3D globe calibrated to its coastline, sea level, and cultural hotspots.',
+                openPeriod: 'Open on 3D Globe',
+                workSingular: 'work',
+                workPlural: 'works',
+                themesKicker: 'Cross-cutting themes',
+                themesHeading: 'Connect artworks across millennia',
+                themesIntro:
+                    'Filter the 3D globe or virtual museum catalog through six anthropological lenses.',
+                themesAll: 'Browse full catalog (15 works)',
+                viewOnGlobe: 'On Globe',
+                viewInMuseum: 'In Museum',
+                featuredKicker: 'Corpus highlights',
+                featuredHeading: 'Three landmark milestones',
+                featuredCompare: 'Compare: Bayeux vs Ma Yuan →',
+                readAnalysis: 'Read full analysis',
+            },
+        };
+
+        const FEATURED_IDS = [1, 9, 13];
+        let dataset = null;
+
+        function createPlaceholderSvg(title, subtitle) {
+            const safeTitle = String(title || '').replace(/[<>&"']/g, '');
+            const safeSub = String(subtitle || '').replace(/[<>&"']/g, '');
+            const svg =
+                '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">' +
+                '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">' +
+                '<stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1e3a8a"/>' +
+                '</linearGradient></defs>' +
+                '<rect width="800" height="500" fill="url(#g)"/>' +
+                '<text x="48" y="235" fill="#f8fafc" font-family="Georgia,serif" font-size="30" font-weight="700">' +
+                safeTitle +
+                '</text>' +
+                '<text x="48" y="275" fill="#93c5fd" font-family="sans-serif" font-size="18">' +
+                safeSub +
+                '</text></svg>';
+            return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+        }
+
+        function renderHome() {
+            if (!dataset) return;
+            const lang = getCurrentLang();
+            const t = HOME_COPY[lang] || HOME_COPY.fr;
+            const { periods, corpus, themes } = dataset;
+
+            document.getElementById('hero-kicker').textContent = t.kicker;
+            document.getElementById('hero-title').innerHTML = t.titleHtml;
+            document.getElementById('hero-subtitle').textContent = t.subtitle;
+            document.querySelector('#hero-cta-globe span').textContent = t.ctaGlobe;
+            document.querySelector('#hero-cta-museum span').textContent = t.ctaMuseum;
+            document.getElementById('hero-cta-project').textContent = t.ctaProject;
+
+            document.querySelector('[data-stat="span-label"]').textContent = t.stats.span;
+            document.querySelector('[data-stat="periods-label"]').textContent = t.stats.periods;
+            document.querySelector('[data-stat="works-label"]').textContent = t.stats.works;
+            document.querySelector('[data-stat="standards-label"]').textContent = t.stats.standards;
+            document.getElementById('stat-periods-count').textContent = String(periods.length);
+            document.getElementById('stat-works-count').textContent = String(corpus.length);
+
+            document.getElementById('periods-kicker').textContent = t.periodsKicker;
+            document.getElementById('periods-heading').textContent = t.periodsHeading;
+            document.getElementById('periods-intro').textContent = t.periodsIntro;
+
+            document.getElementById('themes-kicker').textContent = t.themesKicker;
+            document.getElementById('themes-heading').textContent = t.themesHeading;
+            document.getElementById('themes-intro').textContent = t.themesIntro;
+            document.querySelector('#themes-all-link span').textContent = t.themesAll;
+
+            document.getElementById('featured-kicker').textContent = t.featuredKicker;
+            document.getElementById('featured-heading').textContent = t.featuredHeading;
+            document.getElementById('featured-compare-link').textContent = t.featuredCompare;
+
+            const periodsGrid = document.getElementById('periods-grid');
+            periodsGrid.innerHTML = periods
+                .map((period) => {
+                    const periodWorks = corpus.filter((w) => w.period === period.key);
+                    const countLabel = `${periodWorks.length} ${periodWorks.length > 1 ? t.workPlural : t.workSingular}`;
+                    const seaBadge = getLocalizedField(period.seaLevelLabel, lang);
+                    const title = getLocalizedField(period.title, lang);
+                    const desc = getLocalizedField(period.desc, lang);
+
+                    return `
+            <article class="group flex flex-col justify-between rounded-2xl bg-white border border-slate-200/90 p-6 shadow-sm hover:shadow-xl hover:border-blue-500/40 transition">
+              <div>
+                <div class="flex items-center justify-between gap-3 mb-4">
+                  <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-slate-900 text-blue-300 font-display font-bold text-sm">
+                    ${period.num}
+                  </span>
+                  <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-blue-50 text-blue-700 border border-blue-100">
+                    ${getLocalizedField(period.datesLocalized, lang) || period.dates}
+                  </span>
+                </div>
+
+                <h3 class="font-display text-xl font-bold text-slate-900 group-hover:text-blue-700 transition mb-2">
+                  ${title}
+                </h3>
+
+                <p class="text-xs font-medium text-slate-500 mb-3 flex items-center gap-1.5">
+                  <span class="inline-block w-2 h-2 rounded-full bg-blue-500" aria-hidden="true"></span>
+                  <span>${seaBadge}</span>
+                </p>
+
+                <p class="text-sm text-slate-600 leading-relaxed mb-5">
+                  ${desc}
+                </p>
+              </div>
+
+              <div class="pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">${countLabel}</span>
+                <a
+                  href="./pages/globe.html?period=${encodeURIComponent(period.key)}"
+                  class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-600 hover:text-blue-800 transition"
+                >
+                  <span>${t.openPeriod}</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
+          `;
+                })
+                .join('');
+
+            const themesGrid = document.getElementById('themes-grid');
+            themesGrid.innerHTML = themes
+                .map((theme) => {
+                    const matching = corpus.filter((w) => Array.isArray(w.themes) && w.themes.includes(theme.key));
+                    const label = getLocalizedField(theme.label, lang);
+                    const countLabel = `${matching.length} ${matching.length > 1 ? t.workPlural : t.workSingular}`;
+
+                    return `
+            <div class="glass-panel rounded-2xl p-5 flex flex-col justify-between gap-4 hover:border-blue-400/50 transition">
+              <div class="flex items-start justify-between gap-3">
+                <h3 class="font-display text-lg font-bold text-slate-100">${label}</h3>
+                <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-blue-600/20 text-blue-300 border border-blue-500/30 shrink-0">
+                  ${countLabel}
+                </span>
+              </div>
+              <div class="flex items-center gap-3 text-xs font-semibold">
+                <a
+                  href="./pages/globe.html?theme=${encodeURIComponent(theme.key)}"
+                  class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-blue-600 hover:bg-blue-500 text-white transition"
+                >${t.viewOnGlobe} →</a>
+                <a
+                  href="./pages/musee.html?theme=${encodeURIComponent(theme.key)}"
+                  class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-200 transition"
+                >${t.viewInMuseum}</a>
+              </div>
+            </div>
+          `;
+                })
+                .join('');
+
+            const featuredContainer = document.getElementById('featured-works');
+            const featuredWorks = FEATURED_IDS.map((id) => corpus.find((w) => w.id === id)).filter(Boolean);
+
+            featuredContainer.innerHTML = featuredWorks
+                .map((work) => {
+                    const content = getWorkContent(work, lang);
+                    const imgUrl = resolvePath(work.media?.image);
+                    const fallback = createPlaceholderSvg(content.shortTitle, content.location);
+
+                    return `
+            <article class="glass-panel rounded-2xl overflow-hidden flex flex-col hover:border-blue-400/50 transition">
+              <div class="aspect-[16/10] bg-slate-900 overflow-hidden relative">
+                <img
+                  src="${imgUrl}"
+                  alt="${content.title}"
+                  loading="lazy"
+                  class="w-full h-full object-cover"
+                  onerror="this.onerror=null;this.src='${fallback}';"
+                >
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-slate-950/80 text-blue-300 border border-slate-700/70">
+                  #${work.id} · ${work.dublinCore?.date || ''}
+                </span>
+              </div>
+              <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+                <div>
+                  <p class="text-xs text-blue-400 font-medium mb-1">${content.location}</p>
+                  <h3 class="font-display text-lg font-bold text-slate-50 mb-2">${content.title}</h3>
+                  <p class="text-sm text-slate-300 leading-relaxed">${content.summary}</p>
+                </div>
+                <a
+                  href="./pages/musee.html#${work.id}"
+                  class="inline-flex items-center gap-1.5 text-sm font-semibold text-blue-400 hover:text-blue-300 transition"
+                >
+                  <span>${t.readAnalysis}</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
+          `;
+                })
+                .join('');
+        }
+
+        async function boot() {
+            try {
+                dataset = await loadAllData();
+                renderHome();
+            } catch (err) {
+                console.error(err);
+                const grid = document.getElementById('periods-grid');
+                if (grid) {
+                    grid.innerHTML = `
+            <div class="col-span-full rounded-2xl border border-red-300 bg-red-50 p-6 text-red-900">
+              <p class="font-semibold mb-1">Erreur de chargement des données</p>
+              <p class="text-sm">${err.message}</p>
+            </div>
+          `;
+                }
+            }
+        }
+
+        window.addEventListener('odyssee:langchange', renderHome);
+        boot();
+    </script>
+</body>
+
+</html>

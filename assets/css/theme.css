@@ -1,0 +1,593 @@
+/* ==========================================================================
+   L'Homme et la Mer : Une Odyssée Anthropologique (Architecture V2)
+   Charte graphique « Slate & Blue » — Static-First & Accessibilité native
+   ========================================================================== */
+
+:root {
+    /* Palette Slate & Blue */
+    --slate-950: #020617;
+    --slate-900: #0f172a;
+    --slate-800: #1e293b;
+    --slate-700: #334155;
+    --slate-400: #94a3b8;
+    --slate-300: #cbd5e1;
+    --slate-200: #e2e8f0;
+    --slate-100: #f8fafc;
+
+    --blue-700: #1d4ed8;
+    --blue-600: #2563eb;
+    --blue-500: #3b82f6;
+    --blue-400: #60a5fa;
+    --blue-300: #93c5fd;
+
+    /* Surfaces Glassmorphism */
+    --glass-bg: rgba(15, 23, 42, 0.75);
+    --glass-bg-strong: rgba(2, 6, 23, 0.88);
+    --glass-border: rgba(148, 163, 184, 0.18);
+    --glass-border-hover: rgba(96, 165, 250, 0.45);
+    --glass-blur: 20px;
+    --glass-shadow: 0 20px 50px rgba(2, 6, 23, 0.55);
+
+    /* Typographie */
+    --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+    --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+    /* Mise en page */
+    --header-height: 4.25rem;
+    --radius-sm: 0.5rem;
+    --radius-md: 0.875rem;
+    --radius-lg: 1.25rem;
+    --transition-fast: 180ms cubic-bezier(0.22, 1, 0.36, 1);
+    --transition-base: 300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Base & Reset doux */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-sans);
+    line-height: 1.65;
+    background-color: var(--slate-950);
+    color: var(--slate-100);
+    overflow-x: hidden;
+}
+
+body.theme-light {
+    background-color: var(--slate-100);
+    color: var(--slate-900);
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+}
+
+/* Accessibilité : lien d'évitement & focus clavier visible */
+.skip-link {
+    position: fixed;
+    top: -100%;
+    left: 1rem;
+    z-index: 9999;
+    padding: 0.75rem 1.25rem;
+    border-radius: var(--radius-sm);
+    background-color: var(--blue-600);
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+    box-shadow: 0 10px 25px rgba(2, 6, 23, 0.5);
+    transition: top var(--transition-fast);
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
+
+:focus-visible {
+    outline: 2px solid var(--blue-400);
+    outline-offset: 3px;
+}
+
+/* Surfaces Glassmorphism */
+.glass-panel {
+    background: var(--glass-bg);
+    backdrop-filter: blur(var(--glass-blur));
+    -webkit-backdrop-filter: blur(var(--glass-blur));
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+}
+
+.glass-panel-strong {
+    background: var(--glass-bg-strong);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+}
+
+.glass-card-light {
+    background: rgba(255, 255, 255, 0.86);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+}
+
+/* Dégradé abyssal pour le fond WebGL du Globe 3D */
+.abyss-bg {
+    background:
+        radial-gradient(circle at 50% 42%, rgba(30, 58, 138, 0.32) 0%, rgba(15, 23, 42, 0.85) 48%, #020617 100%);
+}
+
+/* Parallaxe sécurisée Mobile First (désactivée sous 1024px pour éviter le bug Safari iOS) */
+.parallax-section {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+}
+
+@media (min-width: 1024px) {
+    .parallax-section {
+        background-attachment: fixed;
+    }
+}
+
+/* ==========================================================================
+   Header unifié, Navigation & Menu Mobile Burger
+   ========================================================================== */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    height: var(--header-height);
+    background: rgba(2, 6, 23, 0.84);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--glass-border);
+    color: var(--slate-100);
+}
+
+.site-header.site-header--fixed {
+    position: fixed;
+    inset: 0 0 auto 0;
+}
+
+.site-header__inner {
+    max-width: 82rem;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.site-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+    color: var(--slate-100);
+    min-width: 0;
+}
+
+.site-brand__mark {
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 9999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--blue-600), #0ea5e9);
+    box-shadow: 0 0 20px rgba(37, 99, 235, 0.45);
+    flex-shrink: 0;
+}
+
+.site-brand__text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+}
+
+.site-brand__title {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--slate-100);
+    white-space: nowrap;
+}
+
+.site-brand__subtitle {
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--blue-400);
+    white-space: nowrap;
+}
+
+.site-nav {
+    display: none;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+@media (min-width: 1024px) {
+    .site-nav {
+        display: flex;
+    }
+}
+
+.site-nav__link {
+    position: relative;
+    padding: 0.5rem 0.9rem;
+    border-radius: 9999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--slate-300);
+    text-decoration: none;
+    transition: color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.site-nav__link:hover {
+    color: #ffffff;
+    background-color: rgba(148, 163, 184, 0.12);
+}
+
+.site-nav__link[aria-current='page'] {
+    color: #ffffff;
+    background-color: rgba(37, 99, 235, 0.25);
+    box-shadow: inset 0 0 0 1px rgba(96, 165, 250, 0.4);
+}
+
+.site-header__actions {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+/* Sélecteur de langue FR / EN */
+.lang-switch {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.2rem;
+    border-radius: 9999px;
+    background: rgba(15, 23, 42, 0.9);
+    border: 1px solid var(--glass-border);
+}
+
+.lang-switch__btn {
+    border: 0;
+    background: transparent;
+    color: var(--slate-400);
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    padding: 0.3rem 0.6rem;
+    border-radius: 9999px;
+    cursor: pointer;
+    transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.lang-switch__btn:hover {
+    color: var(--slate-100);
+}
+
+.lang-switch__btn[aria-pressed='true'] {
+    background-color: var(--blue-600);
+    color: #ffffff;
+}
+
+/* Bouton menu mobile burger */
+.burger-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--glass-border);
+    background: rgba(15, 23, 42, 0.85);
+    color: var(--slate-100);
+    cursor: pointer;
+    transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.burger-btn:hover {
+    border-color: var(--glass-border-hover);
+    background: rgba(30, 41, 59, 0.95);
+}
+
+@media (min-width: 1024px) {
+    .burger-btn {
+        display: none;
+    }
+}
+
+/* Tiroir navigation mobile */
+.mobile-nav {
+    position: fixed;
+    top: var(--header-height);
+    left: 0;
+    right: 0;
+    z-index: 55;
+    padding: 1rem 1.25rem 1.5rem;
+    background: rgba(2, 6, 23, 0.96);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+    border-bottom: 1px solid var(--glass-border);
+    box-shadow: 0 24px 48px rgba(2, 6, 23, 0.7);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.mobile-nav[hidden] {
+    display: none;
+}
+
+.mobile-nav__link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.85rem 1rem;
+    border-radius: var(--radius-sm);
+    color: var(--slate-200);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.98rem;
+    border: 1px solid transparent;
+    transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.mobile-nav__link:hover {
+    background: rgba(30, 41, 59, 0.75);
+}
+
+.mobile-nav__link[aria-current='page'] {
+    background: rgba(37, 99, 235, 0.22);
+    border-color: rgba(96, 165, 250, 0.45);
+    color: #ffffff;
+}
+
+/* ==========================================================================
+   Footer unifié
+   ========================================================================== */
+.site-footer {
+    background-color: var(--slate-950);
+    border-top: 1px solid var(--glass-border);
+    color: var(--slate-300);
+    padding: 3rem 1.25rem 2.25rem;
+}
+
+.site-footer__inner {
+    max-width: 82rem;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 768px) {
+    .site-footer__inner {
+        grid-template-columns: 1.5fr 1fr 1fr;
+    }
+}
+
+.site-footer__heading {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    color: var(--slate-100);
+    margin: 0 0 0.75rem;
+}
+
+.site-footer__list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.site-footer__link {
+    color: var(--slate-300);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color var(--transition-fast);
+}
+
+.site-footer__link:hover {
+    color: var(--blue-400);
+}
+
+.site-footer__bottom {
+    max-width: 82rem;
+    margin: 2rem auto 0;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.14);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    font-size: 0.8rem;
+    color: var(--slate-400);
+}
+
+/* Badge discret de statut réseau / PWA */
+.offline-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.2rem 0.65rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    background: rgba(15, 23, 42, 0.9);
+    border: 1px solid var(--glass-border);
+    color: var(--slate-300);
+}
+
+.offline-pill__dot {
+    width: 0.45rem;
+    height: 0.45rem;
+    border-radius: 9999px;
+    background-color: #22c55e;
+}
+
+.offline-pill.is-offline .offline-pill__dot {
+    background-color: #f59e0b;
+}
+
+/* ==========================================================================
+   Composants Globe 3D (Marqueurs HTML vectoriels .map-pin) & Musée (Hotspots)
+   ========================================================================== */
+.map-pin {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.28rem 0.65rem 0.28rem 0.42rem;
+    border-radius: 9999px;
+    border: 1px solid rgba(147, 197, 253, 0.55);
+    background: rgba(2, 6, 23, 0.86);
+    color: #f8fafc;
+    font-family: var(--font-sans);
+    font-size: 0.74rem;
+    font-weight: 600;
+    line-height: 1;
+    white-space: nowrap;
+    cursor: pointer;
+    pointer-events: auto;
+    box-shadow: 0 6px 20px rgba(2, 6, 23, 0.75), 0 0 0 1px rgba(37, 99, 235, 0.25);
+    transform: translate(-50%, -50%);
+    transition: transform var(--transition-fast), background-color var(--transition-fast),
+        border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.map-pin:hover,
+.map-pin:focus-visible,
+.map-pin.is-active {
+    background: var(--blue-600);
+    border-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.35), 0 10px 24px rgba(2, 6, 23, 0.8);
+    transform: translate(-50%, -50%) scale(1.07);
+    z-index: 20;
+}
+
+.map-pin__dot {
+    width: 0.55rem;
+    height: 0.55rem;
+    border-radius: 9999px;
+    background: var(--blue-400);
+    box-shadow: 0 0 10px var(--blue-400);
+    flex-shrink: 0;
+}
+
+.map-pin.is-active .map-pin__dot,
+.map-pin:hover .map-pin__dot {
+    background: #ffffff;
+    box-shadow: 0 0 10px #ffffff;
+}
+
+/* Hotspots d'annotation sur les œuvres (Musée Virtuel) */
+.hotspot-dot {
+    position: absolute;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 9999px;
+    border: 2px solid #ffffff;
+    background: rgba(37, 99, 235, 0.9);
+    color: #ffffff;
+    font-size: 0.78rem;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 0 6px rgba(37, 99, 235, 0.28), 0 6px 16px rgba(2, 6, 23, 0.65);
+    transition: transform var(--transition-fast), background-color var(--transition-fast);
+}
+
+.hotspot-dot:hover,
+.hotspot-dot.is-active {
+    transform: translate(-50%, -50%) scale(1.15);
+    background: #1d4ed8;
+}
+
+/* Scrollbar discrète pour les panneaux sombres */
+.custom-scroll::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+    background: rgba(15, 23, 42, 0.4);
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.35);
+    border-radius: 9999px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+    background: rgba(96, 165, 250, 0.6);
+}
+
+/* Animations douces */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* ==========================================================================
+   Accessibilité : Respect strict de prefers-reduced-motion
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .parallax-section {
+        background-attachment: scroll !important;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

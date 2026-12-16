@@ -1,0 +1,13 @@
+﻿# Dépendances Node (la compilation Tailwind se fait vers assets/css/tailwind.min.css)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Fichiers temporaires OS & éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
